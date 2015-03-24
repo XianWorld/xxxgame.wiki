@@ -5,16 +5,21 @@
 
 * [Warhammer 40k: Space Wolf](http://www.spacewolfgame.com/): Write your own saga in the annals of the Space Wolves Chapter as you hunt your sworn enemies the Chaos Space Marines. Savour the atmosphere, as you play this unique combination of turn-based strategy and collectible card game, where you can turn defeat into victory, where events on the battlefield depend on a wise choice of cards and decisions must be planned meticulously.
   * CollectibleCardGame
+
 ![](https://www.exitgames.com/Content/showcases/scr_showcase_photon_warhammer-40k-space-wolf_md.jpg)
 ![](http://a1.mzstatic.com/us/r30/Purple5/v4/58/0f/76/580f76d6-9fcc-e4d3-4caa-5db2dfcc64f0/screen520x924.jpeg)
+
 * [Indestructible](http://www.glu.com/games/view/indestructible): Grab the wheel, load up your guns, hit the road and leave the mangled wrecks of your victories in the dust as you battle to become the best in the exciting vehicular combat game Indestructible!
   * Action,MOBA,Shooter,Photon
+
 ![](http://glu-ggn-assets-146154827.us-east-1.elb.amazonaws.com/0fvENzv99xZSTgkw.jpg)
+
 * [Elements: Epic Heros](http://epicheroesgame.com/): Elements: Epic Heroes, an all-new action role playing game that brings all the fun to fans looking for an immersive experience
   * RPG,Photon
 
 ![](http://a2.mzstatic.com/us/r30/Purple4/v4/5e/27/b0/5e27b069-a8b5-1948-2283-8df05d1dd5d0/screen568x568.jpeg)
 ![](http://a1.mzstatic.com/us/r30/Purple/v4/4e/c3/99/4ec399e7-9ea9-3653-c27c-e95fed75eb1b/screen520x924.jpeg)
+
 * [SAS Zombie Assault 3](http://www.kongregate.com/games/ninjakiwi/sas-zombie-assault-3): Strike back the charging zombies again! SAS Zombie Assault by Ninja Kiwi was completely rebuilt and optimized for iOS. This sequel by AMT Games includes an online multiplayer mode. You can ward off even more zombies in a group of up to 4 players. But beware! The XP at the end of the game depends on how well you perform.
   * Shooter,Photon
 
