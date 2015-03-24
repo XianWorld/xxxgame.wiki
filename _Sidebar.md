@@ -1,14 +1,14 @@
 * Introduction
-  * Goals
+  * [[Goals]]
 * Studies
-  * Game studies
+  * [[Game studies]]
   * Art studies
   * Technology studies
     * Framework
-    * Networking
-    * FSM/AI
+    * [[Networking]]
+    * [[FSM/AI]]
     * Graphics
-    * Engine
+    * [[Game Engine]]
 * Design
   * Game design
   * Technical design
