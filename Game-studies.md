@@ -1,3 +1,21 @@
+## Game definition
+* Loot + Build + Cultivate + Battle
+
+* Loot - Diablo
+  * Props/Equipment/Monster/Character
+  * Equipment random attributes
+* Build - Dungeon Keeper/COC/The Mighty Quest For Epic Loot
+  * Dungeon/Maze/Castle
+  * Trap/Guard/Treasure/Drop/Boss
+* Cultivate - Diablo/WOW
+  * Combat skills/Living skills
+  * Role level/Role Properties
+  * Honor/Achievement
+  * Equipment manufacture/Props assembling/Gem mounting
+* Battle - Diablo/DOTA/LOL
+  * MOG with The hall room system
+  * PVP/GVG/PVE/GVE system
+  * Matchmaking system(COC)
 
 ## Game references
 * [Meltdown](http://store.steampowered.com/app/268220/): Meltdown is a tactical arcade shooter featuring both singleplayer and intense online multiplayer. Become the most skilled soldier, choose your weapons, get the best upgrades, buckle up and start your mission. Be careful, each enemy has it’s own combat style, special AI and gear. Adapt to them to survive! http://www.phenomenongames.com/app/meltdown/
@@ -72,4 +90,3 @@
 * [AirMech](http://store.steampowered.com/app/206500/?snr=1_4_4__128_9): AirMech is fast paced Action RTS that can be played like Dota or Starcraft--you can battle on the ground or command from the skies! Practice solo, or jump into coop or even pvp modes. 1v1, 2v2, or 3v3 plus the army you build to fight alongside you.
 
 ![](http://cdn.akamai.steamstatic.com/steam/apps/206500/header.jpg?t=1421973270)
-
