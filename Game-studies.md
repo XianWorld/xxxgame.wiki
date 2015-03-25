@@ -17,7 +17,7 @@
   * PVP/GVG/PVE/GVE system
   * Matchmaking system(COC)
 
-## Game references
+## Main references
 * [Elements: Epic Heros](http://epicheroesgame.com/): Elements: Epic Heroes, an all-new action role playing game that brings all the fun to fans looking for an immersive experience
   * RPG,Photon
 
@@ -35,6 +35,8 @@
 * [The Mighty Quest For Epic Loot](http://store.steampowered.com/app/239220/?snr=1_4_4__131): The Mighty Quest for Epic Loot is a brand new game from Ubisoft Montreal that thrusts you in an outrageous medieval fantasy world called Opulencia where wealth, status and showboating are the name of the game!
 
 ![](http://cdn.akamai.steamstatic.com/steam/apps/239220/header.jpg?t=1424478641)
+
+## Other references
 
 * [Meltdown](http://store.steampowered.com/app/268220/): Meltdown is a tactical arcade shooter featuring both singleplayer and intense online multiplayer. Become the most skilled soldier, choose your weapons, get the best upgrades, buckle up and start your mission. Be careful, each enemy has it’s own combat style, special AI and gear. Adapt to them to survive! http://www.phenomenongames.com/app/meltdown/
 ![image](https://steamcommunity.com/linkfilter/?url=http://cdn.akamai.steamstatic.com/steam/apps/268220/ss_460342467d9afa38b820f6bc73e4193b49765bb1.1920x1080.jpg?t=1418921181)
