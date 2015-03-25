@@ -3,7 +3,7 @@
 * Studies
   * [[Game studies]]
   * [[Art studies]]
-  * Technology studies
+  * [[Technology studies]]
     * [[Framework]]
     * [[Networking]]
     * [[FSM/AI]]
