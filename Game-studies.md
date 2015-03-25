@@ -18,6 +18,24 @@
   * Matchmaking system(COC)
 
 ## Game references
+* [Elements: Epic Heros](http://epicheroesgame.com/): Elements: Epic Heroes, an all-new action role playing game that brings all the fun to fans looking for an immersive experience
+  * RPG,Photon
+
+![](http://a2.mzstatic.com/us/r30/Purple4/v4/5e/27/b0/5e27b069-a8b5-1948-2283-8df05d1dd5d0/screen568x568.jpeg)
+![](http://a1.mzstatic.com/us/r30/Purple/v4/4e/c3/99/4ec399e7-9ea9-3653-c27c-e95fed75eb1b/screen520x924.jpeg)
+
+* [Fight the Dragon](http://fightthedragon.com/): Fight The Dragon is a community created Hack'n Slash RPG where players can team up and tackle exciting adventures made by other community members with an in-game Adventure Construction Kit.
+  * RPG,Action,Photon,[Steam](http://store.steampowered.com/app/250560/?snr=1_5_1100__1100)
+
+![](http://fightthedragon.com/images/Description_ACK2.jpg)
+
+* [Happy Wars](http://store.steampowered.com/app/246280/?snr=1_5_9__300): Happy Wars is an action-packed massive online multiplayer game where you can play together with as many as 30 players in one online session. And, it’s free-to-play. Team up with players all over the world and go crazy in wacky melees in a fantastic realm of heated sieges and big magical battles! 
+  * Action,MMO
+
+* [The Mighty Quest For Epic Loot](http://store.steampowered.com/app/239220/?snr=1_4_4__131): The Mighty Quest for Epic Loot is a brand new game from Ubisoft Montreal that thrusts you in an outrageous medieval fantasy world called Opulencia where wealth, status and showboating are the name of the game!
+
+![](http://cdn.akamai.steamstatic.com/steam/apps/239220/header.jpg?t=1424478641)
+
 * [Meltdown](http://store.steampowered.com/app/268220/): Meltdown is a tactical arcade shooter featuring both singleplayer and intense online multiplayer. Become the most skilled soldier, choose your weapons, get the best upgrades, buckle up and start your mission. Be careful, each enemy has it’s own combat style, special AI and gear. Adapt to them to survive! http://www.phenomenongames.com/app/meltdown/
 ![image](https://steamcommunity.com/linkfilter/?url=http://cdn.akamai.steamstatic.com/steam/apps/268220/ss_460342467d9afa38b820f6bc73e4193b49765bb1.1920x1080.jpg?t=1418921181)
 
@@ -32,12 +50,6 @@
 
 ![](http://glu-ggn-assets-146154827.us-east-1.elb.amazonaws.com/0fvENzv99xZSTgkw.jpg)
 
-* [Elements: Epic Heros](http://epicheroesgame.com/): Elements: Epic Heroes, an all-new action role playing game that brings all the fun to fans looking for an immersive experience
-  * RPG,Photon
-
-![](http://a2.mzstatic.com/us/r30/Purple4/v4/5e/27/b0/5e27b069-a8b5-1948-2283-8df05d1dd5d0/screen568x568.jpeg)
-![](http://a1.mzstatic.com/us/r30/Purple/v4/4e/c3/99/4ec399e7-9ea9-3653-c27c-e95fed75eb1b/screen520x924.jpeg)
-
 * [SAS Zombie Assault 3](http://www.kongregate.com/games/ninjakiwi/sas-zombie-assault-3): Strike back the charging zombies again! SAS Zombie Assault by Ninja Kiwi was completely rebuilt and optimized for iOS. This sequel by AMT Games includes an online multiplayer mode. You can ward off even more zombies in a group of up to 4 players. But beware! The XP at the end of the game depends on how well you perform.
   * Shooter,Photon
 
@@ -47,14 +59,6 @@
   * MMORPG,Photon
 
 ![](https://www.exitgames.com/Content/showcases/scr_showcase_photon_albion-online_md.jpg)
-
-* [Fight the Dragon](http://fightthedragon.com/): Fight The Dragon is a community created Hack'n Slash RPG where players can team up and tackle exciting adventures made by other community members with an in-game Adventure Construction Kit.
-  * RPG,Action,Photon,[Steam](http://store.steampowered.com/app/250560/?snr=1_5_1100__1100)
-
-![](http://fightthedragon.com/images/Description_ACK2.jpg)
-
-* [Happy Wars](http://store.steampowered.com/app/246280/?snr=1_5_9__300): Happy Wars is an action-packed massive online multiplayer game where you can play together with as many as 30 players in one online session. And, it’s free-to-play. Team up with players all over the world and go crazy in wacky melees in a fantastic realm of heated sieges and big magical battles! 
-  * Action,MMO
 
 * [Elsword](http://store.steampowered.com/app/237310/?snr=1_5_9__300): Elsword is a free-to-play, online action RPG that uses classic side-scrolling game mechanics in an immersive anime inspired world.
   * Action,RPG
@@ -82,10 +86,6 @@
 * [Divinity: Original Sin](http://store.steampowered.com/app/230230/?snr=1_237_querypaginated__104_1): Gather your party and get ready for a new, back-to-the-roots RPG adventure! Discuss your decisions with companions; fight foes in turn-based combat; explore an open world and interact with everything and everyone you see. Join up with a friend to play online in co-op and make your own adventures with 
 
 ![](http://cdn.akamai.steamstatic.com/steam/apps/230230/header.jpg?t=1426757470)
-
-* [The Mighty Quest For Epic Loot](http://store.steampowered.com/app/239220/?snr=1_4_4__131): The Mighty Quest for Epic Loot is a brand new game from Ubisoft Montreal that thrusts you in an outrageous medieval fantasy world called Opulencia where wealth, status and showboating are the name of the game!
-
-![](http://cdn.akamai.steamstatic.com/steam/apps/239220/header.jpg?t=1424478641)
 
 * [AirMech](http://store.steampowered.com/app/206500/?snr=1_4_4__128_9): AirMech is fast paced Action RTS that can be played like Dota or Starcraft--you can battle on the ground or command from the skies! Practice solo, or jump into coop or even pvp modes. 1v1, 2v2, or 3v3 plus the army you build to fight alongside you.
 
