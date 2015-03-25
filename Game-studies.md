@@ -1,5 +1,5 @@
 ## Game definition
-* Loot + Build + Cultivate + Battle
+**A Loot + Build + Cultivate + Battle MOARPG**
 
 * Loot - Diablo
   * Props/Equipment/Monster/Character
