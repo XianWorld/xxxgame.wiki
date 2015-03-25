@@ -12,10 +12,12 @@
   * Role level/Role Properties
   * Honor/Achievement
   * Equipment manufacture/Props assembling/Gem mounting
+  * AI training
 * Battle - Diablo/DOTA/LOL
   * MOG with The hall room system
   * PVP/GVG/PVE/GVE system
   * Matchmaking system(COC)
+  * AI fighting
 
 ## Main references
 * [Elements: Epic Heros](http://epicheroesgame.com/): Elements: Epic Heroes, an all-new action role playing game that brings all the fun to fans looking for an immersive experience
