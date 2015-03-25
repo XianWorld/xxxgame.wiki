@@ -2,12 +2,12 @@
   * [[Goals]]
 * Studies
   * [[Game studies]]
-  * Art studies
+  * [[Art studies]]
   * Technology studies
-    * Framework
+    * [[Framework]]
     * [[Networking]]
     * [[FSM/AI]]
-    * Graphics
+    * [[Graphics]]
     * [[Game Engine]]
 * Design
   * Game design
