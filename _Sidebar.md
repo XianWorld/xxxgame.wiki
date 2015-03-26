@@ -8,6 +8,7 @@
     * [[Networking]]
     * [[FSM/AI]]
     * [[Graphics]]
+    * [[Physics studies]]
     * [[Game Engine]]
 * Design
   * Game design
