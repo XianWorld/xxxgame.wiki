@@ -19,6 +19,16 @@
   * Matchmaking system(COC)
   * AI fighting
 
+## Special gameplay features
+* Combat
+  * action and physics...
+  * body can break apart, and you need jump or crawl to find them and reattach them up.
+  * you can steal other's body part and connect to your body.
+* Scene
+  * traps...
+  * random generated maze with use-defined and mystic system blocks.
+  * areas with physical characteristics and special effects, such as ice/water/sand/swamp/lava etc.
+
 ## Main references
 * [Elements: Epic Heros](http://epicheroesgame.com/): Elements: Epic Heroes, an all-new action role playing game that brings all the fun to fans looking for an immersive experience
   * RPG,Photon
