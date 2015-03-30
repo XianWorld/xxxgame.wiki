@@ -11,6 +11,7 @@
     * [[Animation study]]
     * [[Physics study]]
     * [[Scene study]]
+    * [[Modeling study]]
     * [[Others]]
 * Design
   * Game design
