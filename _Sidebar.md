@@ -4,11 +4,11 @@
   * [[Game studies]]
   * [[Art studies]]
   * [[Technology studies]]
-    * [[Framework]]
+    * [[Framework study]]
     * [[Networking]]
-    * [[FSM/AI]]
-    * [[Graphics]]
-    * [[Physics studies]]
+    * [[FSM/AI study]]
+    * [[Animation study]]
+    * [[Physics study]]
     * [[Game Engine]]
 * Design
   * Game design
