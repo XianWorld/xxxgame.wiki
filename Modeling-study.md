@@ -20,4 +20,13 @@ Improve performance by reducing draw calls!
 
 Mesh Merge is a simple tool that can help reduce draw calls by merging multiple objects into one. It's much better to render a smaller number of large objects than a larger number of small objects. Mesh Merge allows you to do this from inside the Unity editor.
 
+### [Simple Mesh Combine](https://www.assetstore.unity3d.com/en/#!/content/8748)
+
+Features
+One click mesh combine tool
+Easily combine meshes by attaching this script to a GameObject containing meshes with the same material.
+Click the Combine button to merge meshes.
+To decombine just click the Release button.
+
+Easily decrease draw calls to improve game performance. 
 
