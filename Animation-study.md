@@ -38,5 +38,6 @@ The perfect camera solution for your game!
 
 The Adventure Camera & Rig is a AAA quality multi-behavior camera built specifically for quality 3rd Person Action/Adventure games. Use it as a basis for your custom camera system or out-of-the-box to kick start your own adventure!
 
-[Better Trails](https://www.assetstore.unity3d.com/en/#!/content/16076)
+### [Fighter Pack Bundle](https://www.assetstore.unity3d.com/en/#!/content/30804)
+
 
