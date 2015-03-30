@@ -5,7 +5,7 @@
   * [[Art studies]]
   * [[Technology studies]]
     * [[Framework study]]
-    * [[Networking]]
+    * [[Networking study]]
     * [[FSM/AI study]]
     * [[Animation study]]
     * [[Physics study]]
