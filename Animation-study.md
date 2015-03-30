@@ -32,7 +32,11 @@ The perfect character controller for your game!
 
 The Motion Controller is a character controller that supports any type of motion.Motions like jumping, climbing, sneaking, etc. can be built with ease and plugged in as needed.
 
+### [Adventure Camera and Rig](https://www.assetstore.unity3d.com/en/#!/content/13768)
 
+The perfect camera solution for your game!
+
+The Adventure Camera & Rig is a AAA quality multi-behavior camera built specifically for quality 3rd Person Action/Adventure games. Use it as a basis for your custom camera system or out-of-the-box to kick start your own adventure!
 
 [Better Trails](https://www.assetstore.unity3d.com/en/#!/content/16076)
 
