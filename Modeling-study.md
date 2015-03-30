@@ -14,3 +14,10 @@ ProCore is a "Professional Core" for any Unity game developer- a collection of p
 
 Polyworld: Ancient East Toolkit is the second iteration in a suite of tools and 3D artwork to create a flat-shaded, faceted world. 
 
+### [Mesh Merge and Splice](https://www.assetstore.unity3d.com/en/#!/content/18418)
+
+Improve performance by reducing draw calls!
+
+Mesh Merge is a simple tool that can help reduce draw calls by merging multiple objects into one. It's much better to render a smaller number of large objects than a larger number of small objects. Mesh Merge allows you to do this from inside the Unity editor.
+
+
