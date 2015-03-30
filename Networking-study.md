@@ -24,6 +24,22 @@ This library uses Lidgren(client/server) and SlimMath(server), with some patches
 
 The PNet.dll, PNetC.dll, PNetU.dll, and Lidgren.Network.dll should be copied to a Plugins folder in unity. PNet, PNetS, SlimMath, and Lidgren.Network should be referenced in the server. When writing for Unity, reference the PNetU namespace, as it is Unity glue code to PnetC.
 
+### [SuperSocket](http://www.supersocket.net/)
+
+SuperSocket is a light weight, cross platform and extensible socket server application framework. You can use it to build a server side socket application (like game server, GPS server, industrial control system, data acquisition server etc) easily without thinking about how to use socket, how to maintain the socket connections and how socket works.
+
+It is a pure C# project which is designed to be extended, so it is easy to be integrated to your existing system. If your systems (like forum/CRM/MIS/HRM/ERP) are developed in .NET language, you must be able to use SuperSocket to build your socket application as a part of your current system perfectly.
+
+### [Netty](http://netty.io/)
+
+Netty is a NIO client server framework which enables quick and easy development of network applications such as protocol servers and clients. It greatly simplifies and streamlines network programming such as TCP and UDP socket server.
+
+'Quick and easy' doesn't mean that a resulting application will suffer from a maintainability or a performance issue. Netty has been designed carefully with the experiences earned from the implementation of a lot of protocols such as FTP, SMTP, HTTP, and various binary and text-based legacy protocols. As a result, Netty has succeeded to find a way to achieve ease of development, performance, stability, and flexibility without a compromise.
+
+### [OculusVR/RakNet](https://github.com/OculusVR/RakNet)
+
+RakNet is a cross platform, open source, C++ networking engine for game programmers.
+
 ### [MultiLan - Multiplayer network kit](https://www.assetstore.unity3d.com/en/#!/content/10069)
 
 MultiLan is a kit for add easily a network multiplayer mode on your games.
