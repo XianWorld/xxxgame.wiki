@@ -9,3 +9,6 @@
 
 ### Tools
 * [Bundle Manager](https://www.assetstore.unity3d.com/en/#!/content/14035)
+
+### Effects
+* [Better Trails](https://www.assetstore.unity3d.com/en/#!/content/16076)
