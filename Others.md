@@ -9,6 +9,7 @@
 
 ### Tools
 * [Bundle Manager](https://www.assetstore.unity3d.com/en/#!/content/14035)
+* [MultiPlatform ToolKit](https://www.assetstore.unity3d.com/en/#!/content/2116)
 
 ### Effects
 * [Better Trails](https://www.assetstore.unity3d.com/en/#!/content/16076)
