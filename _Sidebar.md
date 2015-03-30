@@ -10,6 +10,7 @@
     * [[FSM&BT study]]
     * [[Animation study]]
     * [[Physics study]]
+    * [[Scene study]]
     * [[Others]]
 * Design
   * Game design
