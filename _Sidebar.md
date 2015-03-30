@@ -6,7 +6,7 @@
   * [[Technology studies]]
     * [[Framework study]]
     * [[Networking study]]
-    * [[FSM/AI study]]
+    * [[FSM/BT study]]
     * [[Animation study]]
     * [[Physics study]]
     * [[Game Engine]]
