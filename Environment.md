@@ -5,4 +5,6 @@
 
 https://msdn.microsoft.com/en-us/library/dn940025(v=vs.120).aspx
 
+unitypackage location: D:\Program Files (x86)\Microsoft Visual Studio 12.0\Common7\IDE\Extensions\Microsoft\Visual Studio Tools for Unity
+
 ### Visual Studio
