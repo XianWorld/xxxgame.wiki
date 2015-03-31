@@ -8,10 +8,10 @@
 unitypackage location: D:\Program Files (x86)\Microsoft Visual Studio 12.0\Common7\IDE\Extensions\Microsoft\Visual Studio Tools for Unity
 
 * Keyboard shortcuts
-  * Open the MonoBehavior Wizard: Ctrl+Shift+M
-  * Open the Quick MonoBehavior Wizard: Ctrl+Shift+Q
-  * Open the Unity Project Explorer: Alt+Shift+E
-  * Access Unity documentation: Ctrl+Alt+M, Ctrl+H
+  * Open the MonoBehavior Wizard: **Ctrl+Shift+M**
+  * Open the Quick MonoBehavior Wizard: **Ctrl+Shift+Q**
+  * Open the Unity Project Explorer: **Alt+Shift+E**
+  * Access Unity documentation: **Ctrl+Alt+M, Ctrl+H**
   * Attach to Unity debugger (player or editor): no default
 
 ### Visual Studio
