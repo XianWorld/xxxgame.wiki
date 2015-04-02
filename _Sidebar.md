@@ -2,6 +2,9 @@
   * [[Goals]]
 * Studies
   * [[Game studies]]
+    * [[Fight The Dragon]]
+    * [[Happy Wars]]
+    * [[The Mighty Quest For Epic Loot]]
   * [[Art studies]]
   * [[Technology studies]]
     * [[Game Engine]]
