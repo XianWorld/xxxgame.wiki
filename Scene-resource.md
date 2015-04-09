@@ -40,3 +40,15 @@ Molten Chasm Dungeon Kit.
 - 1024x1024 textures resolution. 
 
 ![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/bbbf1d9d-9f29-4276-899d-8f9a0fdc1e53_scaled.jpg)
+
+### [Make Your Fantasy Game - Fantasy Environment](https://www.assetstore.unity3d.com/en/#!/content/7101)
+
+A high quality and complete package containing more than 700 assets to give you a quick and easy start for your game. All models are low poly and share textures to keep things running nice and smoothly. 
+
+It comes with two editions: Standard & Mobile. Each of the objects has two UV- sets. 
+
+Standard Edition - Two texture resolutions:256x256px and 512x512px. 
+
+Mobile Edition - All models share only one texture file: 2048x2048px or 4096x4096px, perfectly decrease drawcalls for mobile platform. 
+
+![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/296ddaa9-8cc3-43bc-813b-46689fb11ae6_scaled.jpg)
