@@ -79,6 +79,24 @@ This pack consists of 8 characters. All of them are rigged and animated. They ar
 
 ![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/bd17f1fa-3480-4f01-a24f-a3501f9fadb1_scaled.jpg)
 
+### [Monster Warriors Pack](https://www.assetstore.unity3d.com/en/#!/content/17626)
+
+Four cartoon fantasy monster warrior characters. Hand painted textures, all characters are rigged and animated. Ready to integrate into your game. 
+
+- 1 Drawcall per character. 
+- Meshes around 2,000 tris. 
+- Textures 512 x 512 
+- Two material options: Toon and simple. 
+- 15 animations: Three attacks, idle, two deaths, hit, walk, run, jump, run-jump, getup, win, lose, boring. 
+
+![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/70ef5a98-aff0-44e0-af18-21cf5bae169d_scaled.jpg)
+
+### [Low Poly Micro Monster Pack](https://www.assetstore.unity3d.com/en/#!/content/8606)
+
+7 low poly micro monsters, all are rigged and come with 15+ animations each. Pack contains two versions of each monster, one for mobile (1-2 drawcall) & a standard version (2-3 drawcalls).
+
+![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/4743bdc0-e7f7-4221-949e-601300f4fd27_scaled.jpg)
+
 ## Scene Models
 
 ### [Dungeon Master Kit](https://www.assetstore.unity3d.com/en/#!/content/12619)
