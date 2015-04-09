@@ -23,6 +23,15 @@ Fantasy Weapon Pack is here! Boost your game project with 37 high quality low po
 
 ![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/9b1b3b96-054e-4743-9bfc-c7c25ce9522f_scaled.jpg)
 
+### [RPG Basic Weapon Pack](https://www.assetstore.unity3d.com/en/#!/content/20570)
+
+Model in FBX format 
+Each model Have 512*512 texture size , and come with 2 FX enchantment (Electro/Fire) 
+
+4 Axe, 4 Sword, 4 Mace, 4 Shield , 2 Spear , 2 bow , 2 MagicStaff, 1 scythe , 1 2Hand Sword, 1 2Hand Axe , 1 arrow. 
+
+![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/236c0ef4-259e-4158-8da7-cf282767dc77_scaled.jpg)
+
 ### [Hand Painted Weapons Pack Vol. 1](https://www.assetstore.unity3d.com/en/#!/content/20506)
 
 Package Includes:
