@@ -1,6 +1,28 @@
 
 ## Weapon Models
 
+### [Hand Painted Weapons Pack Vol. 1](https://www.assetstore.unity3d.com/en/#!/content/20506)
+
+Package Includes:
+
+2-Handed Furnace Sword
+Polycount: 582 Tris
+Texture: 1024x1024 Diffuse
+
+2-Handed Frost Axe
+Polycount: 1020 Tris
+Texture: 1024x1024 Diffuse
+
+2-Handed Iron Sword
+Polycount: 848 Tris
+Texture: 1024x1024 Diffuse
+
+2-Handed Crystal Sword
+Polycount:858 Tris
+Texture: 1024x1024 Diffuse
+
+![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/fb8d5ec4-dbec-4494-997f-ce4d6f9a7f1c_scaled.jpg)
+
 ### [Fantasy Armory: Weapons Pack](https://www.assetstore.unity3d.com/en/#!/content/20708)
 
 The package contains over 120 items: swords, axes, maces/hammers, spears, bows, magic wands, shields, many particles and effects like weapon trials, fire, glows, lightnings etc. 
