@@ -1,0 +1,29 @@
+## Character Models & Animations
+
+### [Chibi realm characters bundle](https://www.assetstore.unity3d.com/en/#!/content/15034)
+
+Chibi realm fantasy 3d characters construction kit bundle. 
+- Includes: warriors, wizards, peasants and maidens. 
+- Removable weapons and misc items: swords, axes, hammers, staves, pickaxe etc. 
+- Extremely lowpoly geometry, just ~400 tris per average armed character. 
+- Changeable heads and weapons + 5 texture skins for each character. 
+- 2048x2048 .tga textures 
+- .psd source files included with extra face emotions in separate layers. 
+
+- 92 animations!
+
+![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/a044f90b-a8a4-480c-8178-f43d678b15ff_scaled.jpg)
+
+### [Fantasy Character Pack 01](https://www.assetstore.unity3d.com/en/#!/content/11004)
+
+Low poly Fantasy Character Pack
+This pack consists of four characters: Knight, Wizard, Necromancer and Archer. All of them are rigged and animated. They are generic mecanim and legacy rig set up. Textures are hand painted and are available in TGA and PSD format. Each character is available in different colors.
+
+![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/472c3394-6806-4bf0-ab7e-e601ef91830e_scaled.jpg)
+
+### [Female Warriors Pack](https://www.assetstore.unity3d.com/en/#!/content/15404)
+
+Female Warriors Pack 
+This pack consist of 4 different female characters with 4 colour variations each. All 4 characters come with wings and without wings. They are all Generic Mecanim and Legacy rig set up. See below for details.
+
+![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/d5388cec-5ab3-4f53-b404-90c03d00e519_scaled.jpg)
