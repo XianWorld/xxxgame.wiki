@@ -40,6 +40,15 @@ Rigged and animated.Textures are hand painted. Available in 2 colors. 8 animatio
 
 ![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/50beed52-e1a8-4063-8b93-f9c7139a720c_scaled.jpg)
 
+### [Animal Warriors Pack](https://www.assetstore.unity3d.com/en/#!/content/14923)
+
+This Animal Warriors Pack contains 4 different characters with 4 different colour variations each. 
+
+Low poly Fantasy Bull Warrior
+He is rigged and animated. Generic Mecanim and Legacy Rig set up. Textures are hand painted. Available in 4 colors. 10 animations. Total poly count is only 930 tris.Weapon's lightning Unity Particles is included. 
+
+![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/f6184579-857d-4f21-bc6e-4074eec40b41_scaled.jpg)
+
 ## Scene Models
 
 ### [Dungeon Master Kit](https://www.assetstore.unity3d.com/en/#!/content/12619)
@@ -63,4 +72,3 @@ Molten Chasm Dungeon Kit.
 - 1024x1024 textures resolution. 
 
 ![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/bbbf1d9d-9f29-4276-899d-8f9a0fdc1e53_scaled.jpg)
-
