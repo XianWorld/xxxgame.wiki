@@ -27,3 +27,19 @@ Female Warriors Pack
 This pack consist of 4 different female characters with 4 colour variations each. All 4 characters come with wings and without wings. They are all Generic Mecanim and Legacy rig set up. See below for details.
 
 ![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/d5388cec-5ab3-4f53-b404-90c03d00e519_scaled.jpg)
+
+### [SD toons character pack](https://www.assetstore.unity3d.com/en/#!/content/7492)
+
+Model info: 
+
+Basic girl
+1819 Tris
+Novice girl
+2125 Tris
+
+Basic man
+1698 Tris
+Novice man
+1984 Tris
+
+![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/bac1ddd1-5578-4156-b3a4-9ec4f6417007_scaled.jpg)
