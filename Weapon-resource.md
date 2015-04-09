@@ -23,6 +23,16 @@ Texture: 1024x1024 Diffuse
 
 ![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/fb8d5ec4-dbec-4494-997f-ce4d6f9a7f1c_scaled.jpg)
 
+### [Hand Painted Weapon Pack](https://www.assetstore.unity3d.com/en/#!/content/23372)
+
+Requires Unity 4.6.0 or higher.
+
+Hand Painted Weapon Pack, including two swords, axe, shield and weapon rack. Low poly models and hand painted textures. All objects are detachable and ready to use!
+Asset Details:
+Polycount: 92-372 Tris Texture: 1024x1024
+
+![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/c6cb92bb-250f-4656-94dc-89078c627094_scaled.jpg)
+
 ### [Fantasy Armory: Weapons Pack](https://www.assetstore.unity3d.com/en/#!/content/20708)
 
 The package contains over 120 items: swords, axes, maces/hammers, spears, bows, magic wands, shields, many particles and effects like weapon trials, fire, glows, lightnings etc. 
