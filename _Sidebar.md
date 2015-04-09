@@ -10,6 +10,7 @@
     * [[Monster resource]]
     * [[Scene resource]]
     * [[Loot resource]]
+    * [[Weapon resource]]
   * [[Technology studies]]
     * [[Game Engine]]
     * [[Framework study]]
