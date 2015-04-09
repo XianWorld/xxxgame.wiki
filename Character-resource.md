@@ -43,3 +43,26 @@ Novice man
 1984 Tris
 
 ![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/bac1ddd1-5578-4156-b3a4-9ec4f6417007_scaled.jpg)
+
+### [Knight Character Low Poly](https://www.assetstore.unity3d.com/en/#!/content/28664)
+
+Low poly Knight character
+This is 3D Character packages for game developers. 
+
+This package includes: 
+- 3 character
+- 2 sword 
+
+Animation includes : 
+-idel 
+-air 
+-atk 
+-def 
+-die 
+-hit 
+-jump 
+-run 
+-walk 
+
+![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/3ee9580d-3997-4c4a-bdb8-8cca3bca332d_scaled.jpg)
+
