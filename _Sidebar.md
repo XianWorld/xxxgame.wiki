@@ -9,6 +9,7 @@
     * [[Character resource]]
     * [[Monster resource]]
     * [[Scene resource]]
+    * [[Loot resource]]
   * [[Technology studies]]
     * [[Game Engine]]
     * [[Framework study]]
