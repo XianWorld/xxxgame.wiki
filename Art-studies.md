@@ -22,6 +22,13 @@ This pack consists of four characters: Knight, Wizard, Necromancer and Archer. A
 
 ![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/472c3394-6806-4bf0-ab7e-e601ef91830e_scaled.jpg)
 
+### [Female Warriors Pack](https://www.assetstore.unity3d.com/en/#!/content/15404)
+
+Female Warriors Pack 
+This pack consist of 4 different female characters with 4 colour variations each. All 4 characters come with wings and without wings. They are all Generic Mecanim and Legacy rig set up. See below for details.
+
+![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/d5388cec-5ab3-4f53-b404-90c03d00e519_scaled.jpg)
+
 ## Monster Models & Animations
 
 ### [Chibii Monsters Bundle](https://www.assetstore.unity3d.com/en/#!/content/25230)
