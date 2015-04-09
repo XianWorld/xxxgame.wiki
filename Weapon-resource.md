@@ -1,6 +1,22 @@
 
 ## Weapon Models
 
+### [Fantasy Weapons Pack Vol.1](https://www.assetstore.unity3d.com/en/#!/content/30972)
+
+This package contains 15 handpainted low polygon weapons!
+These gorgeous weapons are perfect for any platform
+
+![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/4db2240d-e761-4833-8c5f-64b7899fc06a_scaled.jpg)
+![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/ae2de2c7-8aea-45e9-a4b7-f961f73d4dd9_scaled.jpg)
+![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/4c8aa10f-b8d6-434b-82e8-3331727035c5_scaled.jpg)
+![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/f621ed2a-ca59-4905-928b-a4a24b38d41f_scaled.jpg)
+
+### [Fantasy Weapon Pack](https://www.assetstore.unity3d.com/en/#!/content/13182)
+
+Fantasy Weapon Pack is here! Boost your game project with 37 high quality low poly weapons. All weapons has unique designs, and is textured with handpainted toon textured. 
+
+![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/b87d4822-eaec-46e6-8897-e8f884630ef4_scaled.jpg)
+
 ### [Hand Painted Weapons Pack Vol. 1](https://www.assetstore.unity3d.com/en/#!/content/20506)
 
 Package Includes:
