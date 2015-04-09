@@ -28,6 +28,8 @@
   * traps...
   * random generated maze with use-defined and mystic system blocks.
   * areas with physical characteristics and special effects, such as ice/water/sand/swamp/lava etc.
+* Flat layers game services
+  * reliable UDP/TCP
 
 ## Main references
 * [Elements: Epic Heros](http://epicheroesgame.com/): Elements: Epic Heroes, an all-new action role playing game that brings all the fun to fans looking for an immersive experience
