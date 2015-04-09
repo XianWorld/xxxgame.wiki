@@ -17,6 +17,12 @@ Fantasy Weapon Pack is here! Boost your game project with 37 high quality low po
 
 ![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/b87d4822-eaec-46e6-8897-e8f884630ef4_scaled.jpg)
 
+### [RPG Swords!](https://www.assetstore.unity3d.com/en/#!/content/7056)
+
+10 great looking swords that can be used for your games! Suited for computer, mobile and browser games with an average triangle count of just 300 tris per sword and use a diffuse and specular materials. 
+
+![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/9b1b3b96-054e-4743-9bfc-c7c25ce9522f_scaled.jpg)
+
 ### [Hand Painted Weapons Pack Vol. 1](https://www.assetstore.unity3d.com/en/#!/content/20506)
 
 Package Includes:
