@@ -56,6 +56,22 @@ He is rigged and animated. Generic Mecanim and Legacy Rig set up. Textures are h
 
 ![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/f6184579-857d-4f21-bc6e-4074eec40b41_scaled.jpg)
 
+###[Fantasy Enemy Pack 01](https://www.assetstore.unity3d.com/en/#!/content/13489)
+
+Low poly Fantasy Enemy Pack 01 v1.6 
+This pack consists of 8 characters. All of them are rigged and animated. They are Generic Mecanim and legacy rig set up.Textures are hand painted. Each character is available in 4 different colors.
+
+-Masked Orc
+-Mushroom Monster
+-Plant Monster
+-Monster Hornet
+-Monster Cat Bat. Added on v1.1
+-Magma Demon. Added on v1.2
+-Flower Monster. Added on v1.3
+-Crawling Bug. Added on v1.4
+
+![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/bd17f1fa-3480-4f01-a24f-a3501f9fadb1_scaled.jpg)
+
 ## Scene Models
 
 ### [Dungeon Master Kit](https://www.assetstore.unity3d.com/en/#!/content/12619)
