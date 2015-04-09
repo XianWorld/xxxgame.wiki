@@ -15,6 +15,8 @@ Chibi realm fantasy 3d characters construction kit bundle.
 
 ![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/a044f90b-a8a4-480c-8178-f43d678b15ff_scaled.jpg)
 
+## Monster Models & Animations
+
 ### [Chibii Monsters Bundle](https://www.assetstore.unity3d.com/en/#!/content/25230)
 
 Chibii monsters: mages and demons. 
@@ -27,6 +29,16 @@ just 300-400 tris per mesh.
 69 animations
 
 ![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/d2339e0e-a9b8-4555-bb30-3cb805e60787_scaled.jpg)
+
+### [Forest Creatures Pack]()
+
+Forest Creatures Pack.
+This huge pack contains 11 forest creatures. Each creature comes in a few colours. All is rigged and animated. For more information, look below. 
+
+Low poly Fantasy Forest Monster Carnivorous Plant.
+Rigged and animated.Textures are hand painted. Available in 2 colors. 8 animations. 2600 tris. Legacy and Generic mecanim ready.
+
+![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/50beed52-e1a8-4063-8b93-f9c7139a720c_scaled.jpg)
 
 ## Scene Models
 
@@ -51,5 +63,4 @@ Molten Chasm Dungeon Kit.
 - 1024x1024 textures resolution. 
 
 ![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/bbbf1d9d-9f29-4276-899d-8f9a0fdc1e53_scaled.jpg)
-
 
