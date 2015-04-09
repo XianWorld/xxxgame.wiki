@@ -1,7 +1,7 @@
 
 ## Character Models & Animations
 
-### [3DRT Chibi realm characters bundle](https://www.assetstore.unity3d.com/en/#!/content/15034)
+### [Chibi realm characters bundle](https://www.assetstore.unity3d.com/en/#!/content/15034)
 
 Chibi realm fantasy 3d characters construction kit bundle. 
 - Includes: warriors, wizards, peasants and maidens. 
@@ -14,6 +14,19 @@ Chibi realm fantasy 3d characters construction kit bundle.
 - 92 animations!
 
 ![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/a044f90b-a8a4-480c-8178-f43d678b15ff_scaled.jpg)
+
+### [Chibii Monsters Bundle](https://www.assetstore.unity3d.com/en/#!/content/25230)
+
+Chibii monsters: mages and demons. 
+4 mages meshes + 12 texture skins for each 
+4 demons meshes + 21 texture skins for each 
+just 300-400 tris per mesh. 
+26 custom items: staves, swords magical items. 
+2048x2048 .tga textures 
+
+69 animations
+
+![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/d2339e0e-a9b8-4555-bb30-3cb805e60787_scaled.jpg)
 
 ## Scene Models
 
