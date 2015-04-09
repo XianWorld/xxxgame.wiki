@@ -93,3 +93,15 @@ This package contains 343 weapons. All the assets share ONLY ONE2048x2048 textur
 
 ![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/99634dea-8d6f-4847-85f0-eeec42b9ef28_scaled.jpg)
 
+### [Great Weapon Pack](https://www.assetstore.unity3d.com/en/#!/content/25231)
+
+Weapon pack for RPG or other fantasy games from the TrioGames Company.
+
+- Ancient Sword (586 Tris)
+- Axe Of Power (480 Tris)
+- Dagger Of Great Speed (370 Tris)
+- Great Shield (172 Tris)
+- Great Stuff Of Magic (1578 Tris)
+- Hammer Of Thunder (496 Tris)
+
+![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/adfd96d0-a7ce-4da5-8757-083876d7138d_scaled.jpg)
