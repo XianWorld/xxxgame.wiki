@@ -1,0 +1,32 @@
+
+## Weapon Models
+
+### [Fantasy Armory: Weapons Pack](https://www.assetstore.unity3d.com/en/#!/content/20708)
+
+The package contains over 120 items: swords, axes, maces/hammers, spears, bows, magic wands, shields, many particles and effects like weapon trials, fire, glows, lightnings etc. 
+Hand-drawn textures give objects a beautiful and unique style. A small amount of triangles allows to use all objects on mobile devices. Most weapons consists of several elements - you can exchange components between other types of weapons. In preparation new items. 
+
+![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/35276e01-28a9-4a6e-aacc-628ed73f0fda_scaled.jpg)
+
+### [MYFG - Weapon Pack](https://www.assetstore.unity3d.com/en/#!/content/14192)
+
+This package contains 343 weapons. All the assets share ONLY ONE2048x2048 texture for a single draw call. 2UV-sets.
+
+- 5 Arrows
+- 21 Axes
+- 6 Bolts
+- 26 Bows
+- 12 Crossbows
+- 33 Daggers
+- 27 Maces
+- 27 Polearms
+- 31 Shields
+- 22 Staffs
+- 41 Swords
+- 18 Two-Handed Axes
+- 27 Two-Handed Maces
+- 29 Two-Handed Swords
+- 18 Wands 
+
+![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/99634dea-8d6f-4847-85f0-eeec42b9ef28_scaled.jpg)
+
