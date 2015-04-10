@@ -29,7 +29,7 @@ This pack consists of four characters: Knight, Wizard, Necromancer and Archer. A
 
 ### [Female Warriors Pack](https://www.assetstore.unity3d.com/en/#!/content/15404)
 
-> **Model: 4.5 (MAX/FBX)**
+> **Model: 4.5 (MAX/FBX, not rigged)**
 
 > **Animation: no**
 
