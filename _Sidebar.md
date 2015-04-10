@@ -11,6 +11,7 @@
     * [[Scene resource]]
     * [[Loot resource]]
     * [[Weapon resource]]
+    * [[Animation resource]]
   * [[Technology studies]]
     * [[Game Engine]]
     * [[Framework study]]
