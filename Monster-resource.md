@@ -35,6 +35,10 @@ He is rigged and animated. Generic Mecanim and Legacy Rig set up. Textures are h
 
 ###[Fantasy Enemy Pack 01](https://www.assetstore.unity3d.com/en/#!/content/13489)
 
+> **Model: 5.0**
+
+> **Animation: 4.5 (legacy/slow/jitters)**
+
 Low poly Fantasy Enemy Pack 01 v1.6 
 This pack consists of 8 characters. All of them are rigged and animated. They are Generic Mecanim and legacy rig set up.Textures are hand painted. Each character is available in 4 different colors.
 
