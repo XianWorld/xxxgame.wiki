@@ -2,6 +2,10 @@
 
 ### [Chibi realm characters bundle](https://www.assetstore.unity3d.com/en/#!/content/15034)
 
+> Model: 5.0 (3 parts: head, body, weapon)
+> Animation: 5.0
+> Mecanim: no
+
 Chibi realm fantasy 3d characters construction kit bundle. 
 - Includes: warriors, wizards, peasants and maidens. 
 - Removable weapons and misc items: swords, axes, hammers, staves, pickaxe etc. 
