@@ -27,6 +27,18 @@ This pack consists of four characters: Knight, Wizard, Necromancer and Archer. A
 
 ![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/472c3394-6806-4bf0-ab7e-e601ef91830e_scaled.jpg)
 
+### [Blade NPC Special Pack V1.5](https://www.assetstore.unity3d.com/en/#!/content/9184)
+
+> These characters are divided into seven parts 
+[Hair, face, body, hands, pants, boots, weapon] for customization.
+
+> This pack has both [Blade warrior V 2.6] and [Blade girl V2.6] and [Blade NPC Chibi Pack]
+
+> Includes all animations in original file for [3D Max 2011]
+
+![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/4cae55dc-f224-45cf-9856-14ed6befc5f8_scaled.jpg)
+![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/e438bafe-7268-42af-85ca-3ed9c97161c6_scaled.jpg)
+
 ### [Female Warriors Pack](https://www.assetstore.unity3d.com/en/#!/content/15404)
 
 > **Model: 4.5 (MAX/FBX, not rigged)**
