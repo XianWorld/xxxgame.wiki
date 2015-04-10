@@ -38,6 +38,30 @@ This pack consist of 4 different female characters with 4 colour variations each
 
 ![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/d5388cec-5ab3-4f53-b404-90c03d00e519_scaled.jpg)
 
+### [Toon Character Pack](https://www.assetstore.unity3d.com/en/#!/content/6698)
+
+Toon Character Pack is a collection of low poly characters with example scripts and effects. The UV's are set up so that it is easy to create new textures.
+
+Features
+• Toon Character Models
+• Low Poly (370 ~ 570tris)
+• Mecanim
+• 30x 2048x2048px Textures
+• Transparent Toon Shader (Ninja)
+• Unity 5 ready 
+
+![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/c6ed0ed0-b221-4b57-ab22-7f6af27150cd_scaled.jpg)
+
+### [Lenzo Character Pack](https://www.assetstore.unity3d.com/en/#!/content/10606)
+
+TheLenzo Character Pack contains: 
+- 17 different characters. 
+- 50 animations that can be used on every model. 
+- Three texture resolutions for each model. 
+- Example scenes and prefabs. 
+
+![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/226379d7-409c-4067-9833-2151b4a8cf4d_scaled.jpg)
+
 ### [SD toons character pack](https://www.assetstore.unity3d.com/en/#!/content/7492)
 
 Model info: 
@@ -75,30 +99,6 @@ Animation includes :
 -walk 
 
 ![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/3ee9580d-3997-4c4a-bdb8-8cca3bca332d_scaled.jpg)
-
-### [Toon Character Pack](https://www.assetstore.unity3d.com/en/#!/content/6698)
-
-Toon Character Pack is a collection of low poly characters with example scripts and effects. The UV's are set up so that it is easy to create new textures.
-
-Features
-• Toon Character Models
-• Low Poly (370 ~ 570tris)
-• Mecanim
-• 30x 2048x2048px Textures
-• Transparent Toon Shader (Ninja)
-• Unity 5 ready 
-
-![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/c6ed0ed0-b221-4b57-ab22-7f6af27150cd_scaled.jpg)
-
-### [Lenzo Character Pack](https://www.assetstore.unity3d.com/en/#!/content/10606)
-
-TheLenzo Character Pack contains: 
-- 17 different characters. 
-- 50 animations that can be used on every model. 
-- Three texture resolutions for each model. 
-- Example scenes and prefabs. 
-
-![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/226379d7-409c-4067-9833-2151b4a8cf4d_scaled.jpg)
 
 ## Designs
 
