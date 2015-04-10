@@ -1,23 +1,5 @@
-## Scene Models
+## Company & Studio
 
-### [Dungeon Master Kit](https://www.assetstore.unity3d.com/en/#!/content/12619)
+### [3DRT.com](https://www.assetstore.unity3d.com/en/#!/publisher/387)
+### [3D SOUL AWESOME (3DSA)](https://www.assetstore.unity3d.com/en/#!/publisher/3867)
 
-Dungeon master kit. 
-A modular fantasy dungeon 3d level construction kit. 
-2x2 meter tile modules for creation of the most sophisticated custom dungeons. 
-3 premade levels included. 
-Single 4048x4048 texture and normal maps are used for the entire pack. 
-Unity Level Builder script is supplied. Build your own levels without limitations. 
-
-![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/21a442ad-708c-4220-8e1a-bdb3668344e3_scaled.jpg)
-
-### [Molten Chasm Dungeon Bundle](https://www.assetstore.unity3d.com/en/#!/content/27596)
-
-Molten Chasm Dungeon Kit. 
-
-- Prebuilt level included as shown in video below. (29k triangles total) 
-- 203 custom objects! Altars, portals, gates, doors, bridges, rocks, stalactites, walls, pillars and many more. 
-- 4 high detailed statues with 3 extra destructed versions each. 
-- 1024x1024 textures resolution. 
-
-![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/bbbf1d9d-9f29-4276-899d-8f9a0fdc1e53_scaled.jpg)
