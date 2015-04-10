@@ -67,6 +67,10 @@ Four cartoon fantasy monster warrior characters. Hand painted textures, all char
 
 ### [Low Poly Micro Monster Pack](https://www.assetstore.unity3d.com/en/#!/content/8606)
 
+> **Model: 5.0**
+
+> **Animation: 5.0 **
+
 7 low poly micro monsters, all are rigged and come with 15+ animations each. Pack contains two versions of each monster, one for mobile (1-2 drawcall) & a standard version (2-3 drawcalls).
 
 ![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/4743bdc0-e7f7-4221-949e-601300f4fd27_scaled.jpg)
