@@ -20,13 +20,6 @@ Chibi realm fantasy 3d characters construction kit bundle.
 
 ![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/a044f90b-a8a4-480c-8178-f43d678b15ff_scaled.jpg)
 
-### [Fantasy Character Pack 01](https://www.assetstore.unity3d.com/en/#!/content/11004)
-
-Low poly Fantasy Character Pack
-This pack consists of four characters: Knight, Wizard, Necromancer and Archer. All of them are rigged and animated. They are generic mecanim and legacy rig set up. Textures are hand painted and are available in TGA and PSD format. Each character is available in different colors.
-
-![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/472c3394-6806-4bf0-ab7e-e601ef91830e_scaled.jpg)
-
 ### [Blade NPC Special Pack V1.5](https://www.assetstore.unity3d.com/en/#!/content/9184)
 
 > **Model: 5.0 (4 parts: head, hair, body, weapon)(7 parts: head, hair, body, legs, gloves, shoes, weapon)**
@@ -42,6 +35,13 @@ This pack consists of four characters: Knight, Wizard, Necromancer and Archer. A
 
 ![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/4cae55dc-f224-45cf-9856-14ed6befc5f8_scaled.jpg)
 ![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/e438bafe-7268-42af-85ca-3ed9c97161c6_scaled.jpg)
+
+### [Fantasy Character Pack 01](https://www.assetstore.unity3d.com/en/#!/content/11004)
+
+Low poly Fantasy Character Pack
+This pack consists of four characters: Knight, Wizard, Necromancer and Archer. All of them are rigged and animated. They are generic mecanim and legacy rig set up. Textures are hand painted and are available in TGA and PSD format. Each character is available in different colors.
+
+![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/472c3394-6806-4bf0-ab7e-e601ef91830e_scaled.jpg)
 
 ### [Female Warriors Pack](https://www.assetstore.unity3d.com/en/#!/content/15404)
 
