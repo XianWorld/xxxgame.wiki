@@ -4,9 +4,7 @@
 
 > **Model: 5.0 (3 parts: head, body, weapon)**
 
-> **Animation: 5.0**
-
-> **Mecanim: no**
+> **Animation: 5.0 (no mecanim)**
 
 Chibi realm fantasy 3d characters construction kit bundle. 
 - Includes: warriors, wizards, peasants and maidens. 
