@@ -69,7 +69,7 @@ Four cartoon fantasy monster warrior characters. Hand painted textures, all char
 
 > **Model: 5.0**
 
-> **Animation: 5.0 **
+> **Animation: 5.0**
 
 7 low poly micro monsters, all are rigged and come with 15+ animations each. Pack contains two versions of each monster, one for mobile (1-2 drawcall) & a standard version (2-3 drawcalls).
 
