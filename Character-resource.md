@@ -29,6 +29,10 @@ This pack consists of four characters: Knight, Wizard, Necromancer and Archer. A
 
 ### [Female Warriors Pack](https://www.assetstore.unity3d.com/en/#!/content/15404)
 
+> **Model: 4.5 (MAX/FBX)**
+
+> **Animation: no**
+
 Female Warriors Pack 
 This pack consist of 4 different female characters with 4 colour variations each. All 4 characters come with wings and without wings. They are all Generic Mecanim and Legacy rig set up. See below for details.
 
