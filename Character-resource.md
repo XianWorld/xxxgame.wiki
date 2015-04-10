@@ -68,6 +68,10 @@ Features
 
 ### [Lenzo Character Pack](https://www.assetstore.unity3d.com/en/#!/content/10606)
 
+> **Model: 4.0 (1 part)**
+
+> **Animation: 4.5 (mecanim)**
+
 TheLenzo Character Pack contains: 
 - 17 different characters. 
 - 50 animations that can be used on every model. 
