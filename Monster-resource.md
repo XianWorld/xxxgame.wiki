@@ -65,6 +65,10 @@ This pack consists of 8 characters. All of them are rigged and animated. They ar
 
 ### [Skeleton Pack](https://www.assetstore.unity3d.com/en/#!/content/5589)
 
+> **Model: 5.0**
+
+> **Animation: 5.0**
+
 This pack contains the 5 family members of the Bone family. Tom, Rattle, Tail, Wish and King Jaw Bone. All are rigged and ready for Unity 4's new animation system Mecanim.
 
 ![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/5d7d0190-4929-40aa-b8ba-6eb243ec339d_scaled.jpg)
