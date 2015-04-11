@@ -54,6 +54,14 @@ Unity Level Builder script is supplied. Build your own levels without limitation
 
 ![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/21a442ad-708c-4220-8e1a-bdb3668344e3_scaled.jpg)
 
+### [Dungeon Props Pack (100+ Objects)](https://www.assetstore.unity3d.com/en/#!/content/6960)
+
+Add a professional touch to your game project with these low poly, hand painted dungeon deco objects. You should find these items easy to reshape and alter as needed or they can just be used as are.
+
+4096 x 4096 texture supplied which can be down sized as required, only 4 draw calls with 100 objects on screen.
+
+![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/88ce6e26-8615-420e-a315-2fac44ec8f61_scaled.jpg)
+
 ### [Molten Chasm Dungeon Bundle](https://www.assetstore.unity3d.com/en/#!/content/27596)
 
 Molten Chasm Dungeon Kit. 
