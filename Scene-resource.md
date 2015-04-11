@@ -17,6 +17,12 @@ Recommended for top down view games .
 
 ![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/61e275a8-fe09-4317-8c7d-03cd6190116a_scaled.jpg)
 
+### [Fantasy Environment Level Set](https://www.assetstore.unity3d.com/en/#!/content/18598)
+
+Let's get started on your fantasy game with this low poly and hand painted set
+
+![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/c8ab8e31-f20f-4394-8700-4a7c73a4d1fd_scaled.jpg)
+
 ## Dungeon Models
 
 ### [Top-Down Dungeons Mobile](https://www.assetstore.unity3d.com/en/#!/content/8000)
