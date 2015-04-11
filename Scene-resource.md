@@ -85,4 +85,10 @@ Mobile Edition - All models share only one texture file: 2048x2048px or 4096x409
 
 ![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/296ddaa9-8cc3-43bc-813b-46689fb11ae6_scaled.jpg)
 
+## Cemetery
 
+### [Cemetery Starter Pack](https://www.assetstore.unity3d.com/en/#!/content/6835)
+
+33 Assets to give you a quick start in building your own cemetery scene. The package includes both a mobile and desktop version of the models plus a 1k & 4k atlas texture.
+
+![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/00e02710-9922-47d5-be9e-5d1ec194e07d_scaled.jpg)
