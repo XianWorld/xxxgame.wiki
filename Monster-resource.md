@@ -53,6 +53,22 @@ This pack consists of 8 characters. All of them are rigged and animated. They ar
 
 ![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/bd17f1fa-3480-4f01-a24f-a3501f9fadb1_scaled.jpg)
 
+### [Low Poly Micro Monster Pack](https://www.assetstore.unity3d.com/en/#!/content/8606)
+
+> **Model: 5.0**
+
+> **Animation: 5.0**
+
+7 low poly micro monsters, all are rigged and come with 15+ animations each. Pack contains two versions of each monster, one for mobile (1-2 drawcall) & a standard version (2-3 drawcalls).
+
+![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/4743bdc0-e7f7-4221-949e-601300f4fd27_scaled.jpg)
+
+### [Skeleton Pack](https://www.assetstore.unity3d.com/en/#!/content/5589)
+
+This pack contains the 5 family members of the Bone family. Tom, Rattle, Tail, Wish and King Jaw Bone. All are rigged and ready for Unity 4's new animation system Mecanim.
+
+![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/5d7d0190-4929-40aa-b8ba-6eb243ec339d_scaled.jpg)
+
 ### [Monster Warriors Pack](https://www.assetstore.unity3d.com/en/#!/content/17626)
 
 Four cartoon fantasy monster warrior characters. Hand painted textures, all characters are rigged and animated. Ready to integrate into your game. 
@@ -65,12 +81,3 @@ Four cartoon fantasy monster warrior characters. Hand painted textures, all char
 
 ![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/70ef5a98-aff0-44e0-af18-21cf5bae169d_scaled.jpg)
 
-### [Low Poly Micro Monster Pack](https://www.assetstore.unity3d.com/en/#!/content/8606)
-
-> **Model: 5.0**
-
-> **Animation: 5.0**
-
-7 low poly micro monsters, all are rigged and come with 15+ animations each. Pack contains two versions of each monster, one for mobile (1-2 drawcall) & a standard version (2-3 drawcalls).
-
-![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/4743bdc0-e7f7-4221-949e-601300f4fd27_scaled.jpg)
