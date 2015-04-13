@@ -18,5 +18,8 @@ Dramatically speed up your time to market for your new 3D or 2D game with Core G
 
 The Third Person Controller is the ultimate framework for ANY 3rd person genre such as third person shooter, adventure, and RPG. The Third Person Controller is extremely flexible and is integrated with Behavior Designer for a lifelike AI.
 
+### [Weapon System](https://www.assetstore.unity3d.com/en/#!/content/7676)
 
+This is a Complete weapons template with more features included. all weapons is ready to attach to your game object and make the weapon system easily.
 
+Important: There's many changes in this version. Please backup your project before update. 
