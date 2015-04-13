@@ -11,8 +11,9 @@
 * [Bundle Manager](https://www.assetstore.unity3d.com/en/#!/content/14035)
 * [MultiPlatform ToolKit](https://www.assetstore.unity3d.com/en/#!/content/2116)
 
-### Testing
+### Debug & Test
 * [Unity Test Tools](https://www.assetstore.unity3d.com/en/#!/content/13802)
+* [vBug: Next-Gen Visual Debugging & Testing tool](https://www.assetstore.unity3d.com/en/#!/content/24747)
 
 ### Effects
 * [Better Trails](https://www.assetstore.unity3d.com/en/#!/content/16076)
