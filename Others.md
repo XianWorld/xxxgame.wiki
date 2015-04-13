@@ -10,6 +10,8 @@
 ### Tools
 * [Bundle Manager](https://www.assetstore.unity3d.com/en/#!/content/14035)
 * [MultiPlatform ToolKit](https://www.assetstore.unity3d.com/en/#!/content/2116)
+* [Maintainer](https://www.assetstore.unity3d.com/en/#!/content/32199)
+* [Prefab Evolution](https://www.assetstore.unity3d.com/en/#!/content/17557)
 
 ### Debug & Test
 * [Unity Test Tools](https://www.assetstore.unity3d.com/en/#!/content/13802)
