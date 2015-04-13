@@ -14,6 +14,7 @@
 ### Debug & Test
 * [Unity Test Tools](https://www.assetstore.unity3d.com/en/#!/content/13802)
 * [vBug: Next-Gen Visual Debugging & Testing tool](https://www.assetstore.unity3d.com/en/#!/content/24747)
+* [Monitor Components](https://www.assetstore.unity3d.com/en/#!/content/23765)
 
 ### Effects
 * [Better Trails](https://www.assetstore.unity3d.com/en/#!/content/16076)
