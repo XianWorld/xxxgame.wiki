@@ -21,6 +21,7 @@
 * Unity projects
   * [MuchDifferent Korea](https://www.assetstore.unity3d.com/en/#!/publisher/9327)
 * [MuchDifferent Korea](http://www.mdkforum.co.kr/xe/)
+* [Testing Multiplayer Games](http://developer.muchdifferent.com/unitypark/General/FunctionalTesting)
 
 ### [Pomelo](https://github.com/NetEase/pomelo)
 A fast,scalable,distributed game server framework for Node.js. 
