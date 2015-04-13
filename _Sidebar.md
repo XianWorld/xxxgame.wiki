@@ -14,7 +14,7 @@
     * [[Animation resource]]
   * [[Technology studies]]
     * [[Game Engine]]
-    * [[Framework study]]
+    * [[Game kit study]]
     * [[Networking study]]
     * [[FSM&BT study]]
     * [[Animation study]]
