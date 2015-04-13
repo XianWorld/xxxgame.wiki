@@ -18,6 +18,15 @@ The Character System is a universal bipedal character controller, made for Unity
 
 Make Skeleton & Vertex Animations right inside the Unity Editor. 
 
+### [ZADE: Action FrameWork](https://www.assetstore.unity3d.com/en/#!/content/11049)
+
+For IK Controls
+Will work in Unity, GamePlay will not be affected
+but Animation will be off with some motions
+
+Previously Known as ZADE: Mecanim Character Controller
+This package is a framework for a 3D-Action Game.
+
 ### [Mecanim Animation Store by Mixamo](https://www.assetstore.unity3d.com/en/#!/content/6444)
 
 Mixamo's Mecanim animation store plugin lets you browse, preview and buy from a selection of thousands of game-ready customizable motions directly in the Unity editor. 
