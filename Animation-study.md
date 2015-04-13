@@ -27,6 +27,13 @@ but Animation will be off with some motions
 Previously Known as ZADE: Mecanim Character Controller
 This package is a framework for a 3D-Action Game.
 
+### [Character Customization](https://www.assetstore.unity3d.com/en/#!/content/8)
+
+This project serves two purposes:
+Having a drop-in solution where it gets really easy for you to have customizable characters in your game.
+Having a sample project that uses AssetBundles extensively, so you have some reference on how to use them effectively.
+The project includes all the fbx files that were used to generate the example assets. Please note that this example project requires Unity Pro due to its use of AssetBundles, a Pro-only feature.
+
 ### [Mecanim Animation Store by Mixamo](https://www.assetstore.unity3d.com/en/#!/content/6444)
 
 Mixamo's Mecanim animation store plugin lets you browse, preview and buy from a selection of thousands of game-ready customizable motions directly in the Unity editor. 
@@ -56,5 +63,4 @@ The perfect camera solution for your game!
 The Adventure Camera & Rig is a AAA quality multi-behavior camera built specifically for quality 3rd Person Action/Adventure games. Use it as a basis for your custom camera system or out-of-the-box to kick start your own adventure!
 
 ### [Fighter Pack Bundle](https://www.assetstore.unity3d.com/en/#!/content/30804)
-
 
