@@ -22,6 +22,7 @@
     * [[Scene study]]
     * [[Modeling study]]
     * [[Game Data study]]
+    * [[GUI study]]
     * [[Others]]
 * Design
   * Game design
