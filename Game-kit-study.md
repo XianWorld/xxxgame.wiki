@@ -38,6 +38,8 @@ This is a Complete weapons template with more features included. all weapons is 
 
 Important: There's many changes in this version. Please backup your project before update. 
 
+## Unity3d new feature demo
+
 ### [Survival Shooter](https://www.assetstore.unity3d.com/en/#!/content/21028)
 
 [Download the slides from the day as a set of instructions](http://willgoldstone.com/utd2014.pdf)
@@ -51,3 +53,16 @@ Unity5 feature PHYSICALLY-BASED SHADING
 [WORKING WITH PHYSICALLY-BASED SHADING: A PRACTICAL APPROACH](http://blogs.unity3d.com/2015/02/18/working-with-physically-based-shading-a-practical-approach/)
 
 ![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/34f5f636-7f6b-4d72-b20a-68935dc972dd_scaled.jpg)
+
+### [Unity Labs](https://www.assetstore.unity3d.com/en/#!/content/33835)
+
+A large third-person example demonstrating some of the new features in Unity 5.0 including lighting, shading, animation, and audio. 
+
+![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/3f15e2bb-4ad0-49ca-9324-f5ffe1867051_scaled.jpg)
+
+### [Stealth](https://www.assetstore.unity3d.com/en/#!/content/7677)
+
+This project is designed to work with the Stealth tutorial Project on Unity's Tutorial area. Visit the tutorial here.
+
+![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/c4135130-5ad4-4869-af80-417ed24a0461_scaled.jpg)
+
