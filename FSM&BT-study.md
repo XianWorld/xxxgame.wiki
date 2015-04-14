@@ -43,3 +43,9 @@ behaviac组件支持全平台，包括Windows/Linux/Android/iOS等，并对Unity
 * 支持多种文件格式的导出，包括XML/BSON/C++/C#等，方便开发过程中的调试，以及提高发布版本的效率。
 * 概述文档、使用手册、深入解析、效率分析等相关文档齐全，便于用户入门及深入了解系统的工作机理。
 * 编辑器功能齐全、易用，支持撤销/重做、预置、子树、事件等。
+
+### [ICode](https://www.assetstore.unity3d.com/en/#!/content/13761)
+
+Quickly make gameplay prototypes, A.I. behaviors, interactions between GameObjects and more. The interface and workflow is similiar to the mecanim system, no need to study completely from scratch. Hundreds of actions and conditions are already availible and more are coming regularly.
+
+![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/69f54096-a08f-4bae-8938-26d972510166_scaled.jpg)
