@@ -4,7 +4,7 @@
 
 ### [RPG Kit Lite](https://www.assetstore.unity3d.com/en/#!/content/19644)
 
-> Know-how: Photon/Data asset/ScriptableObject/Game data editor
+> Know-how: Photon/Data asset/ScriptableObject/Game data editor/AI(ICode)/Settings
 
 > Rating: 5.0
 
