@@ -20,6 +20,8 @@ The Third Person Controller is the ultimate framework for ANY 3rd person genre s
 
 ### [Weapon System](https://www.assetstore.unity3d.com/en/#!/content/7676)
 
+> **Robot/tank game, a lot of gun/missile control and effects, light/explosion/physics.**
+
 This is a Complete weapons template with more features included. all weapons is ready to attach to your game object and make the weapon system easily.
 
 Important: There's many changes in this version. Please backup your project before update. 
