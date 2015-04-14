@@ -4,9 +4,9 @@
 
 ### [RPG Kit Lite](https://www.assetstore.unity3d.com/en/#!/content/19644)
 
-> Know-how: Photon/Data asset/ScriptableObject/Game data editor/AI(ICode)/Settings
+> **Features: Photon/Data asset/ScriptableObject/Game data editor/AI(ICode)/Settings**
 
-> Rating: 5.0
+> **Rating: 5.0**
 
 This project is a RPG Starter Kit for Unity. You will need to study the included state machine system to use the kit successfully. It can take some time to understand the actions and condtions, so i will not claim that this kit is easy to use. What i can say is, that it is very flexible. You can do a lot of things with the build in actions and conditions. The full source code is included so you can change and extend the system.
 
@@ -30,9 +30,9 @@ The Third Person Controller is the ultimate framework for ANY 3rd person genre s
 
 ### [Weapon System](https://www.assetstore.unity3d.com/en/#!/content/7676)
 
-> **Robot/tank game, a lot of gun/missile control and effects, light/explosion/physics.**
+> **Features: Robot/tank game, a lot of gun/missile control and effects, light/explosion/physics.**
 
-> **Rating: 5.0
+> **Rating: 5.0**
 
 This is a Complete weapons template with more features included. all weapons is ready to attach to your game object and make the weapon system easily.
 
