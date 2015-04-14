@@ -143,9 +143,9 @@ Prefab:
   m_IsExploded: 1
 ```
 
-Use AssetDatabase.CreateAsset/AssetDatabase.SaveAssets to serialize Object from file.
+Use `AssetDatabase.CreateAsset`/`AssetDatabase.SaveAssets` to serialize Object from file.
 
-Use Resources.Load/AssetDatabase.LoadAssetAtPath to deserialize, like this:
+Use `Resources.Load`/`AssetDatabase.LoadAssetAtPath` to deserialize, like this:
 ```C#
 	public static Object Load(string path, Type systemTypeInstance) 
         {
