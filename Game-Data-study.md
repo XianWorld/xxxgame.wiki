@@ -4,9 +4,24 @@
 
 * [YamlSerializer-Fork](https://github.com/jbruening/YamlSerializer-Fork): A library that serialize / deserialize C# native objects into YAML1.2 text.
 
-### Unity asset format and object serialize / deserialize
+### Unity asset format and management
 
-Unity prefeb file is in YAML:
+#### Meta File
+
+Unity use meta file and file GUID to manage and associate all resource files.
+Meta file:
+```
+fileFormatVersion: 2
+guid: aa314cb43ff282a4fa08dff1b6f23117
+NativeFormatImporter:
+  userData: 
+```
+
+#### YAML format
+
+Some special files are fomat in YAML,
+
+Unity prefeb file:
 
 ```YAML
 %YAML 1.1
@@ -143,9 +158,52 @@ Prefab:
   m_IsExploded: 1
 ```
 
-Use `AssetDatabase.CreateAsset`/`AssetDatabase.SaveAssets` to serialize Object from file.
+Unity `ScriptObject` asset file:
 
-Use `Resources.Load`/`AssetDatabase.LoadAssetAtPath` to deserialize, like this:
+```YAML
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ef8fc99f4f971045a37fca630b1a139, type: 3}
+  m_Name: Axe
+  itemName: Axe
+  description: Axe
+  prefab: {fileID: 100000, guid: df1e6b0cae2d51047a316662028a2315, type: 2}
+  stackable: 0
+  icon: Axe
+  neededCraftingItems:
+  - item: {fileID: 11400000, guid: e6dc07ba35630a1408407f8b4fe36a09, type: 2}
+    amount: 1
+  - item: {fileID: 11400000, guid: 1557710d8ba3c9b40b001cbc43fd5b9c, type: 2}
+    amount: 1
+  - item: {fileID: 11400000, guid: 1a7084ca7a3ff004e87242b20d56cf14, type: 2}
+    amount: 1
+  dropSound: {fileID: 8300000, guid: f70f48cdb8e76d34c9e50e4ab73ebd1c, type: 3}
+  buyPrice: 22
+  sellPrice: 18
+  coolDown: 0
+  characterClasses:
+  - Warlock
+  bonus: []
+  equipmentRegion: 3
+  overrideMouseTalent: {fileID: 0}
+  overrideIdle: {fileID: 0}
+```
+
+#### Save/Load asset & serialize/deserialize Object
+
+Use `AssetDatabase.CreateAsset`/`AssetDatabase.SaveAssets` to serialize Object to asset file or create/modify meta file.
+
+Use `EditorUtility.SetDirty` to set dirty flag to notify unity the asset is dirty.
+
+Use `Resources.Load`/`AssetDatabase.LoadAssetAtPath` to check meta file and deserialize Object from asset file, like this:
 ```C#
 	public static Object Load(string path, Type systemTypeInstance) 
         {
