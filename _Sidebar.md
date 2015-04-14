@@ -21,6 +21,7 @@
     * [[Physics study]]
     * [[Scene study]]
     * [[Modeling study]]
+    * [[Game Data study]]
     * [[Others]]
 * Design
   * Game design
