@@ -20,6 +20,7 @@
     * [[Animation study]]
     * [[Physics study]]
     * [[Scene study]]
+    * [[Path finding study]]
     * [[Modeling study]]
     * [[Game Data study]]
     * [[GUI study]]
