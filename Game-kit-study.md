@@ -2,6 +2,16 @@
 
 ## References
 
+### [RPG Kit Lite](https://www.assetstore.unity3d.com/en/#!/content/19644)
+
+> Know-how: Photon/Data asset/ScriptableObject/Game data editor
+
+> Rating: 5.0
+
+This project is a RPG Starter Kit for Unity. You will need to study the included state machine system to use the kit successfully. It can take some time to understand the actions and condtions, so i will not claim that this kit is easy to use. What i can say is, that it is very flexible. You can do a lot of things with the build in actions and conditions. The full source code is included so you can change and extend the system.
+
+![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/facc7c4c-c10e-4523-97c2-fb65a7e72ac2_scaled.jpg)
+
 ### [uFrame Game Framework](https://www.assetstore.unity3d.com/en/#!/content/14381)
 
 uFrame is a state of the art game development framework designed to give even the novice developer the tools to work on a professional level. With Diagram Tools, an Action System, and a powerful design model developed specifically for the Unity Engine, you'll be developing games faster than you can come up with them! 
