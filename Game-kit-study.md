@@ -22,6 +22,8 @@ The Third Person Controller is the ultimate framework for ANY 3rd person genre s
 
 > **Robot/tank game, a lot of gun/missile control and effects, light/explosion/physics.**
 
+> **Rating: 5.0
+
 This is a Complete weapons template with more features included. all weapons is ready to attach to your game object and make the weapon system easily.
 
 Important: There's many changes in this version. Please backup your project before update. 
