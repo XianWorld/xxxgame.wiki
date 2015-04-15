@@ -71,3 +71,9 @@ This project is designed to work with the Stealth tutorial Project on Unity's Tu
 This sample scene offers you the chance to try out Unity 5's lighting and effects in a small interior scene.
 
 ![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/30a8cea2-f800-4323-973b-89a80b0e6d09_scaled.jpg)
+
+### [République Tech Demo](https://www.assetstore.unity3d.com/en/#!/content/34352)
+
+République Remastered was the first fully featured PC & Mac title to debut using Unity 5. Now, Camouflaj provides you with a streamlined slice of their game for developers to explore powerful new Unity 5 features. For more about the game, check out their Journey to Unity 5 series here: Journey to Unity 5
+
+![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/57d6fe7b-862a-4d63-ac75-d3e96c282a8a_scaled.jpg)
