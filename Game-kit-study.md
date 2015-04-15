@@ -38,6 +38,16 @@ This is a Complete weapons template with more features included. all weapons is 
 
 Important: There's many changes in this version. Please backup your project before update. 
 
+### [UFPS : Ultimate FPS](https://www.assetstore.unity3d.com/en/#!/content/2943)
+
+> **Features: FPS/Controls/Camera/resources**
+
+> **Rating: 5.0**
+
+Featuring the SMOOTHEST CONTROLS and the most POWERFUL FPS CAMERA available for Unity, Ultimate FPS is an awesome script pack for achieving that special AAA FPS feeling. A fantastic way to enhance your FPS - or get you started on a new one!
+
+![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/33fdb74a-dfdd-4c2c-b92f-ecf2c41e3d1d_scaled.jpg)
+
 ## Unity3d new feature demo
 
 ### [Survival Shooter](https://www.assetstore.unity3d.com/en/#!/content/21028)
