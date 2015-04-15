@@ -66,3 +66,8 @@ This project is designed to work with the Stealth tutorial Project on Unity's Tu
 
 ![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/c4135130-5ad4-4869-af80-417ed24a0461_scaled.jpg)
 
+### [Corridor Lighting Example](https://www.assetstore.unity3d.com/en/#!/content/33630)
+
+This sample scene offers you the chance to try out Unity 5's lighting and effects in a small interior scene.
+
+![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/30a8cea2-f800-4323-973b-89a80b0e6d09_scaled.jpg)
