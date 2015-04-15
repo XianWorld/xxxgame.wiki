@@ -16,7 +16,13 @@
   * Cache: Redis
   * DB: MangoDB
 
-## Product frameworks
+## Key
+* game data
+  * edit/export/management
+  * data format/serialize/deserialize
+  * inspector/editor
+* user control
+
 
 ## Work flow
 
