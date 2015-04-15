@@ -6,6 +6,104 @@
 
 ### Unity asset format and management
 
+#### Unity asset object
+
+* Audio Clip
+  * Format: The audio file formats that Unity can import are .aif, .wav, .mp3, and .ogg. Unity can also import tracker modules in the .xm, .mod, .it, and .s3m formats. 
+  * Asset Class: AudioClip
+  * Component: AudioSource/AudioListener
+
+* Text Asset: 
+  * Format: .txt/.html/.htm/.xml/.bytes/json/.csv/yaml/.fnt
+  * Class: TextAsset
+
+* Mesh:
+  * Format: Unity can read .FBX, .dae (Collada), .3DS, .dxf and .obj files, Unity can also import, through conversion: Max, Maya, Blender, Cinema4D, Modo, Lightwave & Cheetah3D files, e.g. .MAX, .MB, .MA etc.
+By default, .fbx, .max, .jas and .c4d files have a scale of 0.01, .mb, .ma, .lxo, .dxf, .blend and .dae files have a scale of 1.0 and .3ds files have a scale of 0.1.
+  * Asset Class: Mesh
+  * Component: MeshFilter/MeshRenderer/SkinnedMeshRenderer
+
+* Font
+  * Format: Supported Font formats are TrueType Fonts (.ttf files) and OpenType Fonts (.otf files).
+* Custom fonts
+  * Format: .fontsettings
+
+* PhysicsMaterial2D
+  * Format: .physicsmaterial2d
+  * Asset Class: PhysicsMaterial2D
+  * Component: Collider2D
+
+* PhysicMaterial
+  * Format: .physicMaterial
+  * Asset Class: PhysicMaterial
+  * Component: Collider
+
+* Flare
+  * Format: .flare
+  * Asset Class: Flare
+  * Component: LensFlare
+
+* Shader
+  * Format: .shader
+  * Asset Class: Shader
+
+* ComputeShader
+  * Format: .compute
+  * Asset Class: ComputeShader
+
+* Material
+  * Format: .material
+  * Asset Class: Material
+  * Component: MeshRenderer/SkinnedMeshRenderer
+
+* Procedural Materials
+  * Format: Unity’s Procedural Material system is based around an industry standard product called Substance, developed by [Allegorithmic](http://www.allegorithmic.com/). A Procedural Material is supplied as a Substance Archive file (SBSAR) which you can import like any other asset.
+  * Asset Class: Material
+
+* Texture2D
+  * Format: Unity can read the following file formats: PSD, TIFF, JPG, TGA, PNG, GIF, BMP, IFF, PICT. It should be noted that Unity can import multi-layer PSD & TIFF files just fine.
+  * Asset Class: Texture2D
+
+* Movie Texture
+  * Format: Video files are imported via Apple QuickTime. Supported file types are what your QuickTime installation can play (usually .mov, .mpg, .mpeg, .mp4, .avi, .asf). 
+  * Asset Class: MovieTexture
+
+* Cubmap: .cubmap
+  * Format: .material
+  * Asset Class: Material
+
+* Render Texture
+  * Format: .rendertexture
+  * Asset Class: RenderTexture
+  * Component: Camera
+
+* Animation Clip
+  * Format: .anim
+  * Asset Class: AnimationClip
+  * Component: Animation/Animator(AnimatorController)
+
+* Animator controller
+  * Format: .controller
+  * Asset Class: AnimatorController
+  * Component: Animator
+
+* Animator overide controller
+  * Format: .overridecontroller
+  * Asset Class: AnimatorOverrideController
+
+* Prefeb
+  * Format: .prefab
+  * Asset Class: GameObject?
+
+#### Unity asset importer/manager/processor 
+
+* AssetPostprocessor
+* AssetModificationProcessor
+* AssetImporter
+* AssetDatabase
+* AssetBundle
+* AssetPreview
+
 #### Meta File
 
 Unity use meta file and file GUID to manage and associate all resource files.
