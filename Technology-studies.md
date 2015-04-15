@@ -35,7 +35,13 @@
   * edit/export/management
   * data format/serialize/deserialize
   * inspector/editor
-
+  * game settings
+* game resource
+  * asset/asset bundles
+  * resource management
+  * load/unload/pooling
+* game logic
+  * FSM/BT
 
 ## Work flow
 
