@@ -233,3 +233,19 @@ YAML: YAML Ain't Markup Language
 
 What It Is: YAML is a human friendly data serialization
   standard for all programming languages.
+
+## References
+
+### [Game Data Editor](https://www.assetstore.unity3d.com/en/#!/content/18480)
+
+Game Data Editor is the complete data management package for Unity. GDE will manage your game data with minimal configuration. It handles all data serialization and provides generated custom data classes for fast access and modification on the fly. 
+
+![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/c8e2211e-622c-44c4-961e-1a9862ecbf37_scaled.jpg)
+
+### [Full Inspector: Inspect Everything](https://www.assetstore.unity3d.com/en/#!/content/14913)
+
+Full Inspector super-powers the Inspector so that it just works, even with generics and inheritance. Enjoy a proper list editor. See why Full Inspector is so well loved -- you won't be able to use Unity without it after trying it out! 
+
+Full Inspector seamlessly integrates your favorite serializer into Unity, whether is be Full Serializer, Json.NET, protobuf-net, BinaryFormatter, or a custom solution. 
+
+![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/0b1cfa49-1c64-405c-a11f-0fc8689a0e31_scaled.jpg)
