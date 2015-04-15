@@ -11,7 +11,8 @@
 * Server
   * Framework: Photon/SFS/Pomelo*
   * Communication: TCP/UDP
-  * Message: Protobuf/JSON/RPC
+  * Message: Protobuf/JSON
+  * Object transfer/Function call: State sync/RPC/event
 * DB
   * Cache: Redis
   * DB: MangoDB
@@ -42,6 +43,9 @@
   * load/unload/pooling
 * game logic
   * FSM/BT
+* network
+  * netmanager/netview
+  * state sync/RPC
 
 ## Work flow
 
