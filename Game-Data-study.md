@@ -249,3 +249,18 @@ Full Inspector super-powers the Inspector so that it just works, even with gener
 Full Inspector seamlessly integrates your favorite serializer into Unity, whether is be Full Serializer, Json.NET, protobuf-net, BinaryFormatter, or a custom solution. 
 
 ![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/0b1cfa49-1c64-405c-a11f-0fc8689a0e31_scaled.jpg)
+
+### [Advanced Inspector](https://www.assetstore.unity3d.com/en/#!/content/18025)
+
+You won't need to write custom editor ever again.
+
+The Advanced Inspector gives you full control over how items are displayed, named, colored or even created, directly from attributes.
+
+![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/241d6271-4780-44dc-b703-45f38e7ca02f_scaled.jpg)
+
+### [Generic Inspector](https://www.assetstore.unity3d.com/en/#!/content/25485)
+
+Sick of writing custom inspector ? This package is for you ! 
+45 C# Attributes to easily and quickly create beautiful and efficient custom inspectors. 
+
+![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/0da90500-1519-4b0f-a2db-d5a33d11412a_scaled.jpg)
