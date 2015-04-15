@@ -17,11 +17,24 @@
   * DB: MangoDB
 
 ## Key
+* scene
+  * terrain/module
+  * scene management
+  * scene data
+  * path finding
+* character
+  * module/animation
+  * animator/animator controller/root motion
+  * physics/ragdoll/IK control
+  * user control/input/camera control
+  * foot placement
+* combat
+  * skill stream define/edit: action/effect/sound/judgment etc.
+  * physics effects
 * game data
   * edit/export/management
   * data format/serialize/deserialize
   * inspector/editor
-* user control
 
 
 ## Work flow
