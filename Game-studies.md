@@ -114,3 +114,7 @@
 ### [itch.io](http://itch.io/)
 
 itch.io is a simple way to find and share indie games online for free.
+
+### [DESURA](http://www.desura.com)
+
+### [INDIEDB](http://www.indiedb.com/)
