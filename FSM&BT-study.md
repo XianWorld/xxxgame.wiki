@@ -46,6 +46,10 @@ behaviac组件支持全平台，包括Windows/Linux/Android/iOS等，并对Unity
 
 ### [ICode](https://www.assetstore.unity3d.com/en/#!/content/13761)
 
+> **Features: Another Playmaker**
+
+> **Rating: 4.0**
+
 Quickly make gameplay prototypes, A.I. behaviors, interactions between GameObjects and more. The interface and workflow is similiar to the mecanim system, no need to study completely from scratch. Hundreds of actions and conditions are already availible and more are coming regularly.
 
 ![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/69f54096-a08f-4bae-8938-26d972510166_scaled.jpg)
