@@ -47,6 +47,13 @@
   * netmanager/netview
   * state sync/RPC
 
+## Design requirements
+1. use unity editor edit:
+  * client resource (for client)
+  * game data (for client and server)
+  * game scripts (for client and server)
+2. server use game data edited and exported by unity editor to construct the game world
+
 ## Work flow
 
 ## Company & Studios
