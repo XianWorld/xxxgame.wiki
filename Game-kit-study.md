@@ -30,6 +30,10 @@ plyGame is a visual game development tool for the Unity game engine. It allows d
 
 ### [Core GameKit](https://www.assetstore.unity3d.com/en/#!/content/6640)
 
+> **Features: Bull Shit**
+
+> **Rating: 1.0**
+
 Dramatically speed up your time to market for your new 3D or 2D game with Core GameKit! We've covered most of your bases with full pooling & combat systems, pickup support (for coins / health packs etc.), Player (and enemy) stat modification, enemy wave set up and level design tools with all the options you need! All done in minutes with no coding required!
 
 ### [Third Person Controller](https://www.assetstore.unity3d.com/en/#!/content/27438)
