@@ -3,19 +3,27 @@
 
 ### [Playmaker](https://www.assetstore.unity3d.com/en/#!/content/368)
 
-> Features: FSM/HFSM/data save&load/extensions
+> **Features: FSM/HFSM/data save&load/extensions**
 
-> Rating: 4.5 (no original behaviour tree/no source code/state is not behaviour like)
+> **Rating: 4.5 (no original behaviour tree/no source code/state is not behaviour like)**
 
 Quickly make gameplay prototypes, A.I. behaviors, animation graphs, interactive objects, cut-scenes, walkthroughs..
 
 ### [Behavior Designer](https://www.assetstore.unity3d.com/en/#!/content/15277)
 
-> Features: BT/data save&load/extensions
+> **Features: BT/data save&load/extensions**
 
-> Rating: 4.5 (no original FSM/no editor source code)
+> **Rating: 4.5 (no original FSM/no editor source code)**
 
 Behavior trees are used by AAA studios to create a lifelike AI. With Behavior Designer, you can bring the power of behaviour trees to Unity!
+
+### [Behaviour Machine Pro](https://www.assetstore.unity3d.com/en/#!/content/16224)
+
+> **Features: BT/data save&load/extensions**
+
+> **Rating: 5.0 (bad node serialization)**
+
+Behaviour Machine is an elegant way to add the power of state machines, behaviour trees and visual scripting to Unity. It lets you continue with your workflow and does not lag your project.
 
 ### [NodeCanvas 2](https://www.assetstore.unity3d.com/en/#!/content/14914)
 
@@ -29,14 +37,6 @@ The complete, fully extendable Visual Behaviour Authoring solution to create adv
 Blox 2 is a Visual Scripting solution for the Unity game engine.
 
 It allows you to add behaviour to objects via a drag-and-drop interface with interconnecting Blocks (actions) that responds on Events while the object is in a specific State.
-
-### [Behaviour Machine Pro](https://www.assetstore.unity3d.com/en/#!/content/16224)
-
-> Features: BT/data save&load/extensions
-
-> Rating: 5.0 (bad node serialization)
-
-Behaviour Machine is an elegant way to add the power of state machines, behaviour trees and visual scripting to Unity. It lets you continue with your workflow and does not lag your project.
 
 ### [behaviac](https://github.com/TencentOpen/behaviac)
 
