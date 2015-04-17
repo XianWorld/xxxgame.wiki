@@ -13,6 +13,10 @@
   * Asset Class: AudioClip
   * Component: AudioSource/AudioListener
 
+* MonoScript
+  * Format: .cs/.js/..
+  * Class: MonoScript(TextAsset)
+
 * Text Asset: 
   * Format: .txt/.html/.htm/.xml/.bytes/json/.csv/yaml/.fnt
   * Class: TextAsset
