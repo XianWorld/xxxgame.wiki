@@ -13,19 +13,23 @@ Quickly make gameplay prototypes, A.I. behaviors, animation graphs, interactive 
 
 > **Features: BT/data save&load/extensions**
 
-> **Rating: 4.5 (no original FSM/no editor source code)**
+> **Rating: 4.0 (no original FSM/no editor source code)**
 
 Behavior trees are used by AAA studios to create a lifelike AI. With Behavior Designer, you can bring the power of behaviour trees to Unity!
 
 ### [Behaviour Machine Pro](https://www.assetstore.unity3d.com/en/#!/content/16224)
 
-> **Features: BT/data save&load/extensions**
+> **Features: FSM/BT/Dialog Tree/mono behaviour/extensions**
 
-> **Rating: 5.0 (bad node serialization)**
+> **Rating: 4.9 (bad node serialization)**
 
 Behaviour Machine is an elegant way to add the power of state machines, behaviour trees and visual scripting to Unity. It lets you continue with your workflow and does not lag your project.
 
 ### [NodeCanvas 2](https://www.assetstore.unity3d.com/en/#!/content/14914)
+
+> **Features: FSM/BT/JSON/extensions**
+
+> **Rating: 4.9 (2.2?)**
 
 The complete, fully extendable Visual Behaviour Authoring solution to create advanced AI and Logic, including three dinstict, full featured modules all build upon the same framework:
 - Behaviour Trees
