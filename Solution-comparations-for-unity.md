@@ -48,11 +48,11 @@ Conclusion: There are many other networking solutions out there that aren't list
 DarkRift and Forge are neck to neck in flexibility, performance, and ease of use but DarkRift is the winner in bandwidth efficiency. If you have a team and experience and want as good performance as you can get as well as a clear foundation to build on, I recommend DarkRift. For me, well, I'm a one man team and can use all the back-end I can get. With that said, I'm really looking forward to using Forge's lightweight framework with their planned integrated database and cloud. So complete a networking library as this will be the first of its kind. Forge it is!
 
 free open source:
--massivenet, runs inside unity server instance like ulink or Forge, tailored for mmos seamless large open worlds, (no room based games tho).
--PNet c# console standalone unity networking like server for room based games .
+- massivenet, runs inside unity server instance like ulink or Forge, tailored for mmos seamless large open worlds, (no room based games tho).
+- PNet c# console standalone unity networking like server for room based games .
 
 commercial:
--smartfox server java server for mmos or roomed based games.
--electrotank, same as smartfox,
--Tnet c# server for room based games works like photon cloud like a relay where clients are authoritative, but you can host anywhere and no monthly fees.
--appwarp, nice java server like smartfox but cheaper.
+- smartfox server java server for mmos or roomed based games.
+- electrotank, same as smartfox,
+- Tnet c# server for room based games works like photon cloud like a relay where clients are authoritative, but you can host anywhere and no monthly fees.
+- appwarp, nice java server like smartfox but cheaper.
