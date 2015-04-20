@@ -16,6 +16,7 @@
     * [[Game Engine]]
     * [[Game kit study]]
     * [[Networking study]]
+      * [[Solution comparations for unity]]
     * [[FSM&BT study]]
     * [[Animation study]]
     * [[Physics study]]
