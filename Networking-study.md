@@ -1,3 +1,16 @@
+## Requirements
+
+* Integrated with Unity3D, use lots of advantages of unity such as editor/ECS/assets/crossplatform
+* Client/Server can develop with same framework/library/plugins
+* Reliable/Unreliable UDP, support TCP/HTTP
+* Open source/C#(C++) for optimization and extension
+* Support State synchronization and RPC
+* Support Unity Netview like components
+* Support MO/MMO ARPG
+* Support extended server such as Lobby/Scene/Zone
+* Support Redis/MySql/PostgreSQL as DB cache/persistent layer
+* For Indie game development
+
 ## Solution
 
 
