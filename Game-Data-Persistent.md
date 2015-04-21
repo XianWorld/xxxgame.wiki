@@ -39,6 +39,7 @@ The world's most popular open source database
 The world's most advanced open source database
 
 ### [MyBatis](http://blog.mybatis.org/)
+* [MyGeneration](https://www.baidu.com/link?url=ymE5snNT2BA7H_4Hqr3gaWJ3nyoWTAylchuPwe1bMlJHDA382YNmbj_Z68lxAKoeV7WRI_DPdw21Xw1GDRa2Ua&wd=MyGeneration&issp=1&f=8&ie=utf-8&tn=baiduhome_pg&inputT=1237&oq=iba&sug=ibatis)
 
 ### [TheHunter/PersistentLayer](https://github.com/TheHunter/PersistentLayer)
 
