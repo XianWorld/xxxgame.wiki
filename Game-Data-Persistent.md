@@ -40,5 +40,8 @@ The world's most advanced open source database
 
 ### [MyBatis](http://blog.mybatis.org/)
 
+### [TheHunter/PersistentLayer](https://github.com/TheHunter/PersistentLayer)
+
+This is a DAL infrastructure which exposes contracts (interfaces and abstract classes), which defines default policies for making CRUD operations on any KIND of data store.
 
 
