@@ -24,6 +24,7 @@
     * [[Path finding study]]
     * [[Modeling study]]
     * [[Game Data study]]
+      * [[Game Data Persistent]]
     * [[GUI study]]
     * [[Others]]
 * Design
