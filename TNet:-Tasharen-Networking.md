@@ -18,3 +18,5 @@
 * Need more information? Check the Documentation page, or read up on the steps on how to get started.
 
 
+### uPnP & LAN discovery
+
