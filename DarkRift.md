@@ -3,6 +3,7 @@
   * Plugin dll load and execute
   * Simple server configuration
   * Database plugin interface
+  * TCP
   * Message object serialization extensions (BUT need to optimize)
   * Full source code from Reflector
   * No separate server lib but a console application
