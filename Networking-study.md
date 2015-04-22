@@ -66,6 +66,15 @@ MultiOnline is a kit to easily add an online multiplayer mode to your games.
 
 ### [DarkRift](https://www.assetstore.unity3d.com/en/#!/content/16712)
 
+> Features: 
+>   * Plugin dll load and execute
+>   * Message object serialization extensions (BUT need to optimize)
+>   * Full source code from Reflector
+>   * No separate server lib but a console application
+>   * Command line function and the commands can be extended by plugin
+>   * Support customize message body with BinaryReader/BinaryWriter (BUT new the stream and reader/writer every times).
+>   * Support object serializer/deserializer by BinaryFormatter.Serialze/Deserialize (BUT new a MemoryStream/BinaryFormatter every times).
+
 DarkRift Servers are fast - they were designed to be.
 
 DarkRift is a new, fast and highly flexible networking solution for your project allowing you to build authorative and passive servers that suit your project perfectly. Server side plugins can be written in C# and allow you to moderate and check every peice of data coming through - No more hacked clients playing on your game!
