@@ -72,6 +72,10 @@ DarkRift Servers are fast - they were designed to be.
 
 DarkRift is a new, fast and highly flexible networking solution for your project allowing you to build authorative and passive servers that suit your project perfectly. Server side plugins can be written in C# and allow you to moderate and check every peice of data coming through - No more hacked clients playing on your game!
 
+### [massivenet](https://github.com/jakevn/MassiveNet)
+
+Unity3d UDP networking library focused on high-CCU, multi-server architecture.
+
 ### [SmartFoxServer](http://www.smartfoxserver.com/)
 * Unity projects
   * [SmartFoxServer2X Multiplayer SDK](https://www.assetstore.unity3d.com/en/#!/content/17261)
