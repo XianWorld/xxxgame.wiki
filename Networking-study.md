@@ -10,6 +10,10 @@
 * Support extended server such as Lobby/Scene/Zone
 * Support Redis/MySql/PostgreSQL as DB cache/persistent layer
 * For Indie game development
+* Design & Implementation features
+  * byte[] Stream wrapper, basically support efficient stream read/write without any middle layer translation.
+  * object pool for buffer/parser/message object/others.
+
 
 ## Solution
 
