@@ -60,6 +60,12 @@ MultiLan is a kit for add easily a network multiplayer mode on your games.
 
 MultiOnline is a kit to easily add an online multiplayer mode to your games. 
 
+### [DarkRift](https://www.assetstore.unity3d.com/en/#!/content/16712)
+
+DarkRift Servers are fast - they were designed to be.
+
+DarkRift is a new, fast and highly flexible networking solution for your project allowing you to build authorative and passive servers that suit your project perfectly. Server side plugins can be written in C# and allow you to moderate and check every peice of data coming through - No more hacked clients playing on your game!
+
 ### [SmartFoxServer](http://www.smartfoxserver.com/)
 * Unity projects
   * [SmartFoxServer2X Multiplayer SDK](https://www.assetstore.unity3d.com/en/#!/content/17261)
