@@ -1,6 +1,7 @@
 
 ### Features: 
   * Plugin dll load and execute
+  * Simple server configuration
   * Message object serialization extensions (BUT need to optimize)
   * Full source code from Reflector
   * No separate server lib but a console application
