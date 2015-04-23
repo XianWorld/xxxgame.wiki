@@ -7,6 +7,8 @@
 
 * [RFC 1151 (Version 2)](http://tools.ietf.org/html/rfc1151)
 
+* [RDP（Reliable--UDP）Library](http://blog.csdn.net/mmz_xiaokong/article/details/38704943)
+
 * [一种基于UDP的可靠传输协议分析与研究](http://wenku.baidu.com/view/4ad1eb3767ec102de2bd8995.html?re=view)
 
 * [基于UDP的可靠传输协议的研究与实现](http://wenku.baidu.com/view/485665adba0d4a7303763a16.html)
