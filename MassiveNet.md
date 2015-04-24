@@ -27,3 +27,9 @@ Some of its features and design goals include:
 * Chanel for (un)reliable udp
 * NetMessage for RPC communication
 * Peer: NetPeerRing
+* NetScope: Maintains state and configuration for scope calculation, as well as events for when this particular scope goes in/out of scope for the connection associated with this socket. ViewId/Scope network level of detail (LOD) lookup for each in-scope view. 1=Every, 2=Every other, 3=Every fourth sync.
+  * int InScopeDist: How close a connection must be to the NetView for the connection to be set in-scope for the NetView.
+  * int OutScopeDist: How far away a connection must be to a NetView for the connection to be set out-of-scope for the NetView.
+  * int LevelOne: If within this distance, scope level will be set to one (the most frequent sync rate). Anything beyond this range will be set to either scope level two or three.
+  * int LevelTwo: If within this distance, scope level will be set to two (the middle frequency sync rate). Anything beyond this range will be set to scope level three.
+
