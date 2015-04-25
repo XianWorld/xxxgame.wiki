@@ -32,4 +32,4 @@ Some of its features and design goals include:
   * int OutScopeDist: How far away a connection must be to a NetView for the connection to be set out-of-scope for the NetView.
   * int LevelOne: If within this distance, scope level will be set to one (the most frequent sync rate). Anything beyond this range will be set to either scope level two or three.
   * int LevelTwo: If within this distance, scope level will be set to two (the middle frequency sync rate). Anything beyond this range will be set to scope level three.
-
+* NetView/NetViewManager
