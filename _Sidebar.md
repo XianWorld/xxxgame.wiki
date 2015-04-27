@@ -28,6 +28,7 @@
     * [[Path finding study]]
     * [[Modeling study]]
     * [[Game Data study]]
+      * [[Data Format]]
       * [[Game Data Persistent]]
     * [[GUI study]]
     * [[Others]]
