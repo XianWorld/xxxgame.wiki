@@ -21,7 +21,7 @@
       * [[DarkRift]]
       * [[TNet: Tasharen Networking]]
       * [[MassiveNet]]
-      * [[Netty]]
+      * [[Netty & Mina]]
     * [[FSM&BT study]]
     * [[Animation study]]
     * [[Physics study]]
