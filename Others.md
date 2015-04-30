@@ -28,3 +28,6 @@
 
 ### Effects
 * [Better Trails](https://www.assetstore.unity3d.com/en/#!/content/16076)
+
+### Extensions
+* [UniExtender](https://www.assetstore.unity3d.com/en/#!/content/2597)
