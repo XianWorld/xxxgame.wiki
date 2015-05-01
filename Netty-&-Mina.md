@@ -12,6 +12,10 @@
 * [网络编程之nagle算法和TCP_NODELAY](http://blog.csdn.net/historyasamirror/article/details/6423235)
 * [网络编程之KeepAlive vs. heart-beat](http://blog.csdn.net/historyasamirror/article/details/6419916)
 * [网络编程之 keepalive](http://blog.csdn.net/historyasamirror/article/details/5526486)
+* [epoll“传说中”的性能](http://blog.csdn.net/historyasamirror/article/details/5833259)
+* [Reactor pattern](http://en.wikipedia.org/wiki/Reactor_pattern)
+* [Reactor – An Object Behavioral Pattern for Demultiplexing and Dispatching Handles for Synchronous Events](http://www.cs.wustl.edu/~schmidt/PDF/reactor-siemens.pdf)
+* [高性能网络编程6–reactor反应堆与定时器管理](http://blog.csdn.net/russell_tao/article/details/17452997)
 
 ### Projects
 
