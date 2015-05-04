@@ -22,6 +22,9 @@
 * [TCP的连接与终止](http://blog.csdn.net/sicofield/article/details/9001392)
 
 * [UDP-based Data Transfer Protocol](http://en.wikipedia.org/wiki/UDP-based_Data_Transfer_Protocol)
+* [Streaming Text Oriented Messaging Protocol](http://en.wikipedia.org/wiki/Streaming_Text_Oriented_Messaging_Protocol): Simple (or Streaming) Text Oriented Message Protocol (STOMP), formerly known as TTMP, is a simple text-based protocol, designed for working with message-oriented middleware. It provides an interoperable wire format that allows STOMP clients to talk with any message broker supporting the protocol. It is thus language-agnostic, meaning a broker developed for one programming language or platform can receive communications from client software developed in another language.
+
+* [Real Time Streaming Protocol](http://en.wikipedia.org/wiki/Real_Time_Streaming_Protocol): The Real Time Streaming Protocol (RTSP) is a network control protocol designed for use in entertainment and communications systems to control streaming media servers. The protocol is used for establishing and controlling media sessions between end points. Clients of media servers issue VCR-style commands, such as play and pause, to facilitate real-time control of playback of media files from the server.
 
 ### Designs
 
