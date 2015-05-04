@@ -21,6 +21,8 @@
 
 * [TCP的连接与终止](http://blog.csdn.net/sicofield/article/details/9001392)
 
+* [UDP-based Data Transfer Protocol](http://en.wikipedia.org/wiki/UDP-based_Data_Transfer_Protocol)
+
 ### Designs
 
 * 通讯基于udp 
