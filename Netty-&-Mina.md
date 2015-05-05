@@ -17,6 +17,7 @@
 * [Reactor – An Object Behavioral Pattern for Demultiplexing and Dispatching Handles for Synchronous Events](http://www.cs.wustl.edu/~schmidt/PDF/reactor-siemens.pdf)
 * [高性能网络编程6–reactor反应堆与定时器管理](http://blog.csdn.net/russell_tao/article/details/17452997)
 * [纳格算法](http://zh.wikipedia.org/wiki/%E7%B4%8D%E6%A0%BC%E7%AE%97%E6%B3%95)
+* [Mina](http://mina.apache.org/)
 
 ### Projects
 
