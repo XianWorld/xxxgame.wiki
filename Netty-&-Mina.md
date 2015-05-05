@@ -19,4 +19,14 @@
 
 ### Projects
 
-* [coderplay/nfs-rpc](https://github.com/coderplay/nfs-rpc): An Abstract High Performance RPC Framework with mina/netty/grizzly/aio implemenation.
+#### [coderplay/nfs-rpc](https://github.com/coderplay/nfs-rpc)
+
+An Abstract High Performance RPC Framework with mina/netty/grizzly/aio implemenation.
+
+#### [Astn/JSON-RPC.NET](https://github.com/Astn/JSON-RPC.NET)
+
+JSON-RPC.Net is a high performance Json-Rpc 2.0 server, leveraging the popular JSON.NET library. Host in ASP.NET, also supports sockets and pipes, oh my!
+
+Requirements
+
+dotnet 4.0 or mono
