@@ -31,29 +31,29 @@ Mina.NET is a network application framework which helps users develop high perfo
 
 Mina.NET is often called:
 
-NIO framework library,
-client server framework library, or
-a networking socket library
+* NIO framework library,
+* client server framework library, or
+* a networking socket library
 Features
 
 Mina.NET is a simple yet full-featured network application framework which provides:
 
-Unified API for various transport types:
-TCP/IP & UDP/IP via .NET asynchronous socket
-Serial communication (RS232)
-Loopback (in-application pipe) communication
-You can implement your own!
-Filter interface as an extension point;
-Low-level and high-level API:
-Low-level: uses IoBuffers
-High-level: uses user-defined message objects and codecs
-Highly customizable thread model:
-Single thread
-One thread pool
-More than one thread pools
-Out-of-the-box SSL · TLS
-Overload shielding & traffic throttling
-Stream-based I/O support via StreamIoHandler
+* Unified API for various transport types:
+* TCP/IP & UDP/IP via .NET asynchronous socket
+* Serial communication (RS232)
+* Loopback (in-application pipe) communication
+* You can implement your own!
+* Filter interface as an extension point;
+* Low-level and high-level API:
+* Low-level: uses IoBuffers
+* High-level: uses user-defined message objects and codecs
+* Highly customizable thread model:
+* Single thread
+* One thread pool
+* More than one thread pools
+* Out-of-the-box SSL · TLS
+* Overload shielding & traffic throttling
+* Stream-based I/O support via StreamIoHandler
 
 #### [Astn/JSON-RPC.NET](https://github.com/Astn/JSON-RPC.NET)
 
