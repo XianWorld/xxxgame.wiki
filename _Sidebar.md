@@ -16,7 +16,7 @@
     * [[Game Engine]]
     * [[Game kit study]]
     * [[Networking study]]
-      * [[Reliable UDP]]
+      * [[Reliable UDP & UDT]]
       * [[Solution comparations for unity]]
       * [[DarkRift]]
       * [[TNet: Tasharen Networking]]
