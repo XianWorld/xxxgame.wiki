@@ -55,6 +55,8 @@ Mina.NET is a simple yet full-featured network application framework which provi
 * Overload shielding & traffic throttling
 * Stream-based I/O support via StreamIoHandler
 
+[Mina.NET: a network application framework](https://mina.codeplex.com/)
+
 #### [Astn/JSON-RPC.NET](https://github.com/Astn/JSON-RPC.NET)
 
 JSON-RPC.Net is a high performance Json-Rpc 2.0 server, leveraging the popular JSON.NET library. Host in ASP.NET, also supports sockets and pipes, oh my!
