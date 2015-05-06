@@ -64,3 +64,14 @@ The Adventure Camera & Rig is a AAA quality multi-behavior camera built specific
 
 ### [Fighter Pack Bundle](https://www.assetstore.unity3d.com/en/#!/content/30804)
 
+### [Anime Studio Pro 10](https://www.assetstore.unity3d.com/en/#!/content/20652)
+
+Quickly create 2D animated content or sprite sheets for your Unity game!
+ 
+Anime Studio Pro 10 is a complete 2D animation program that comes with all of the tools you need.
+ 
+Take the work out of tedious frame-by-frame animation with our revolutionary bone rigging system. Adding animation to your characters and scenes is fast and easy.
+ 
+Import your character or scene files and export complete animations with lifelike movements using FBX export for easy integration with Unity.
+
+![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/5a406897-9282-4c2d-98a5-d270e6e91dee_scaled.jpg)
