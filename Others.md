@@ -12,6 +12,7 @@
 * [MultiPlatform ToolKit](https://www.assetstore.unity3d.com/en/#!/content/2116)
 * [Maintainer](https://www.assetstore.unity3d.com/en/#!/content/32199)
 * [Prefab Evolution](https://www.assetstore.unity3d.com/en/#!/content/17557)
+* [net-commons/common-logging](https://github.com/net-commons/common-logging)
 
 ### Debug & Test
 
