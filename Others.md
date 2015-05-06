@@ -13,6 +13,8 @@
 * [Maintainer](https://www.assetstore.unity3d.com/en/#!/content/32199)
 * [Prefab Evolution](https://www.assetstore.unity3d.com/en/#!/content/17557)
 * [net-commons/common-logging](https://github.com/net-commons/common-logging)
+* [apache/log4net](https://github.com/apache/log4net/tree/trunk/src/log4net)
+* [draxov/UnityLog4Net](https://github.com/draxov/UnityLog4Net)
 
 ### Debug & Test
 
