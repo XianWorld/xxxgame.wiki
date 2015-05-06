@@ -30,3 +30,23 @@ To decombine just click the Release button.
 
 Easily decrease draw calls to improve game performance. 
 
+### [Mesh Materializer](https://www.assetstore.unity3d.com/en/#!/content/28583)
+
+Mesh Materializer can convert any mesh with any number of vertices to flat style for imitating low poly effect: 
+• Simple mesh 
+• Skinned mesh 
+• Terrain 
+
+Mesh Materializer can calculate and bake useful data to mesh vertex: 
+• Textures and Color (bake one texture or blend two) 
+• Procedural material (Substance) 
+• Mesh vertex color 
+• Unity ambient color 
+• Image based lighting 
+• Lightmap (Unity 4) 
+• Ambient occlusion 
+• Displace 
+
+Mesh Materializer can optimize mesh by removing unused data. 
+
+![](https://d2ujflorbtfzji.cloudfront.net/package-screenshot/0c2b2ab8-88e0-41dc-964f-f817c79245d3_scaled.jpg)
