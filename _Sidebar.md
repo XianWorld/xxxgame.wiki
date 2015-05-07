@@ -32,6 +32,7 @@
       * [[Data Format]]
       * [[Game Data Persistent]]
     * [[GUI study]]
+    * [IOC study]
     * [[Others]]
 * Design
   * Game design
