@@ -4,6 +4,12 @@
 
 ## C# & .Net
 
+### [patterns & practices - Unity](http://unity.codeplex.com/)
+
+The Unity Application Block (Unity) is a lightweight extensible dependency injection container with support for constructor, property, and method call injection.
+
+Unity addresses the issues faced by developers engaged in component-based software engineering. Modern business applications consist of custom business objects and components that perform specific or generic tasks within the application, in addition to components that individually address cross cutting concerns such as logging, authentication, authorization, caching, and exception handling. 
+
 ### [ninject/Ninject](https://github.com/ninject/ninject) :1234:
 
 Ninject is a lightning-fast, ultra-lightweight dependency injector for .NET applications. It helps you split your application into a collection of loosely-coupled, highly-cohesive pieces, and then glue them back together in a flexible manner. By using Ninject to support your software's architecture, your code will become easier to write, reuse, test, and modify.
