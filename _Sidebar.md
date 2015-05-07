@@ -33,6 +33,7 @@
       * [[Game Data Persistent]]
     * [[GUI study]]
     * [[IOC study]]
+    * [[Compress & Decompress study]]
     * [[Others]]
 * Design
   * Game design
