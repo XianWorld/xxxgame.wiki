@@ -34,6 +34,7 @@
     * [[GUI study]]
     * [[IOC study]]
     * [[Compress & Decompress study]]
+    * [[Thread & Task study]]
     * [[Others]]
 * Design
   * Game design
