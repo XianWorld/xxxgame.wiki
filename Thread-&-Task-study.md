@@ -5,6 +5,8 @@
 Quartz.NET is a full-featured, open source job scheduling system that can be used from smallest apps to large scale enterprise systems.
 Quartz.NET is a pure .NET library written in C# and is a port of very popular open source Java job scheduling framework, Quartz. This project owes very much to original Java project, it's father James House and the project contributors.
 
+* [quartznet/quartznet](https://github.com/quartznet/quartznet)
+
 ### [jgeurts/FluentScheduler](https://github.com/jgeurts/FluentScheduler)
 
 A task scheduler that uses fluent interface to configure schedules. Useful for running cron jobs/automated tasks from your application.
