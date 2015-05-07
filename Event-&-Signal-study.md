@@ -1,3 +1,6 @@
+## Technology
+
+* [Chain of Responsibility](http://www.oodesign.com/chain-of-responsibility-pattern.html)
 
 ## Unity3D
 
