@@ -33,7 +33,7 @@
       * [[Data Format]]
       * [[Game Data Persistent]]
     * [[GUI study]]
-    * [[IOC study]]
+    * [[DI & IOC study]]
     * [[Compress & Decompress study]]
     * [[Thread & Task study]]
     * [[Event & Signal study]]
