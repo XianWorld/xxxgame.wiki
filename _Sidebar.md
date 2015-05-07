@@ -35,6 +35,7 @@
     * [[IOC study]]
     * [[Compress & Decompress study]]
     * [[Thread & Task study]]
+    * [[Event & Signal study]]
     * [[Others]]
 * Design
   * Game design
