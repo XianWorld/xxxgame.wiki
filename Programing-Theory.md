@@ -24,3 +24,9 @@ a class should have only a single responsibility (i.e. only one potential change
 * [Dependency inversion principle](http://en.wikipedia.org/wiki/Dependency_inversion_principle)
 
 one should “Depend upon Abstractions. Do not depend upon concretions.”[8]
+
+## ECS
+
+* [A Data-Driven Game Object System](http://scottbilas.com/files/2002/gdc_san_jose/game_objects_slides.pdf)
+* [Entity Systems are the future of MMOG development – Part 1](http://t-machine.org/index.php/2007/09/03/entity-systems-are-the-future-of-mmog-development-part-1/)
+
