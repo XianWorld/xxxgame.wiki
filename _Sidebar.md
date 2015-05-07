@@ -14,6 +14,7 @@
     * [[Animation resource]]
   * [[Technology studies]]
     * [[Game Engine]]
+    * [[Programing Theory]]
     * [[Game kit study]]
     * [[Networking study]]
       * [[Reliable UDP & UDT]]
