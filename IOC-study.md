@@ -1,5 +1,5 @@
 
-## Unity3D packages
+## Unity3D
 
 ### [StrangeIoC](https://www.assetstore.unity3d.com/en/#!/content/9267)
 
@@ -39,3 +39,6 @@ Svelto IoC Container is the evolution of my first IoC container that I created a
 Please read my blog post for more information: http://www.sebaslab.com/svelto-inversion-of-control-container/
 
 The ad hoc example can be found here: https://github.com/sebas77/Svelto-IoC-Example
+
+* [IoC Container for Unity3D – part 1](http://www.sebaslab.com/ioc-container-for-unity3d-part-1/)
+* [IoC Container for Unity3D – part 2](http://www.sebaslab.com/ioc-container-for-unity3d-part-2/)
