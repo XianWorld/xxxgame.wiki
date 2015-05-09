@@ -1,5 +1,7 @@
 ## C# & .Net
 
+* [线程处理对象和功能](https://msdn.microsoft.com/zh-cn/library/vstudio/9xyf641a(v=vs.80).aspx)
+
 ### [Quartz Enterprise Scheduler .NET](http://www.quartz-scheduler.net/)
 
 Quartz.NET is a full-featured, open source job scheduling system that can be used from smallest apps to large scale enterprise systems.
