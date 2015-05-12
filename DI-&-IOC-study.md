@@ -32,6 +32,23 @@ Key features
 * Multiple contexts with cross-context bus
 * Don't see just what you need? Easy to extend!
 
+* [strangeioc/strangeioc](https://github.com/strangeioc/strangeioc)
+Current version: v0.7.0
+
+Website: http://strangeioc.github.io/strangeioc/
+
+
+> Strange attractors create predictable patterns, often in chaotic systems.
+
+Strange is a super-lightweight and highly extensible Inversion-of-Control (IoC) framework, written specifically for C# and Unity. We've validated Strange on web, standalone, and iOS, and Android.
+
+* [Overview](http://strangeioc.github.com/strangeioc/exec.html)
+* [StrangeIoC documentation](http://strangeioc.github.com/strangeioc/docs/html/index.html)
+* [The Big, Strange How-To](http://strangeioc.github.com/strangeioc/TheBigStrangeHowTo.html)
+* [Do you use RobotLegs? You're in luck! This Strange page is for you!](http://strangeioc.github.com/strangeioc/rl.html)
+* [FAQ](http://strangeioc.github.com/strangeioc/faq.html)
+* [Feature requests/Bug reports](https://github.com/strangeioc/strangeioc/issues)
+
 ### [MinIOC - An IOC framework for Unity](https://www.assetstore.unity3d.com/en/#!/content/25562)
 
 MinIOC is a small but flexible C# IOC framework that is fully compatible with Unity.
