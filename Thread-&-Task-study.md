@@ -13,6 +13,17 @@ Quartz.NET is a pure .NET library written in C# and is a port of very popular op
 
 A task scheduler that uses fluent interface to configure schedules. Useful for running cron jobs/automated tasks from your application.
 
+### [codesoda/Scheduler](https://github.com/codesoda/Scheduler)
+
+CodeSoda.Scheduler is a simple Task Scheduler in C# that enables any WinForms or ASP.NET /MVC project to run scheduled tasks in the background.
+It understands running a task AT a certain time, EVERY x time or can also host self managed tasks.
+
+CodeSoda.Scheduler does not interact with the system scheduled tasks in anyway and runs using threads within the hosted process.
+
+
+Inspired by
+- https://github.com/jmettraux/rufus-scheduler
+
 ## Unity3D
 
 ### [sebas77/TaskRunner](https://github.com/sebas77/TaskRunner)
