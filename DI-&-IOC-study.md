@@ -10,6 +10,11 @@ Prism provides guidance designed to help you more easily design and build rich, 
 
 Prism includes reference implementations, QuickStarts, reusable library code (the Prism Library), and extensive documentation. This version of Prism targets the Microsoft .NET Framework 4.0 and Silverlight 4 and includes new guidance around the Model-View-ViewModel (MVVM) pattern, navigation, and the Managed Extensibility Framework (MEF). Because Prism is built on the .NET Framework 4.0 (which includes WPF) and Silverlight 4, familiarity with these technologies is useful for evaluating and adopting Prism.
 
+### [Caliburn-Micro/Caliburn.Micro](https://github.com/Caliburn-Micro/Caliburn.Micro)
+
+A small, yet powerful framework, designed for building applications across all XAML platforms. Its strong support for MV* patterns will enable you to build your solution quickly, without the need to sacrifice code quality or testability.
+http://caliburnmicro.com/
+
 ### [patterns & practices - Unity](http://unity.codeplex.com/)
 
 The Unity Application Block (Unity) is a lightweight extensible dependency injection container with support for constructor, property, and method call injection.
