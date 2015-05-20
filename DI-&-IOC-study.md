@@ -1,7 +1,9 @@
 ## Technology
 
 * [Composition Root](http://blog.ploeh.dk/2011/07/28/CompositionRoot/)
+* [Inversion of Control containers and the Dependency Injection pattern](http://www.martinfowler.com/articles/injection.html) on Martin Fowler's website.
 * [Design Patterns: Dependency Injection](https://msdn.microsoft.com/en-us/magazine/cc163739.aspx) in MSDN Magazine.
+* [Loosen Up: Tame Your Software Dependencies for More Flexible Apps](https://msdn.microsoft.com/en-us/magazine/cc337885.aspx) in MSDN Magazine.
 
 ## C# & .Net
 
@@ -27,6 +29,12 @@ Unity addresses the issues faced by developers engaged in component-based softwa
 ### [ninject/Ninject](https://github.com/ninject/ninject) :1234:
 
 Ninject is a lightning-fast, ultra-lightweight dependency injector for .NET applications. It helps you split your application into a collection of loosely-coupled, highly-cohesive pieces, and then glue them back together in a flexible manner. By using Ninject to support your software's architecture, your code will become easier to write, reuse, test, and modify.
+
+### [Castle Project](http://www.castleproject.org/container/index.html)
+
+### [StructureMap](http://structuremap.sourceforge.net/Default.htm)
+
+### [Spring.NET](http://www.springframework.net/)
 
 ## Unity3D
 
