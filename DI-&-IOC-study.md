@@ -1,6 +1,7 @@
 ## Technology
 
 * [Composition Root](http://blog.ploeh.dk/2011/07/28/CompositionRoot/)
+* [Design Patterns: Dependency Injection](https://msdn.microsoft.com/en-us/magazine/cc163739.aspx) in MSDN Magazine.
 
 ## C# & .Net
 
