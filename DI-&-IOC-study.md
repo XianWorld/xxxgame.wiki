@@ -11,7 +11,7 @@ Prism provides guidance designed to help you more easily design and build rich, 
 
 Prism includes reference implementations, QuickStarts, reusable library code (the Prism Library), and extensive documentation. This version of Prism targets the Microsoft .NET Framework 4.0 and Silverlight 4 and includes new guidance around the Model-View-ViewModel (MVVM) pattern, navigation, and the Managed Extensibility Framework (MEF). Because Prism is built on the .NET Framework 4.0 (which includes WPF) and Silverlight 4, familiarity with these technologies is useful for evaluating and adopting Prism.
 
-**Other containers: Castle Windsor, StructureMap, and Spring.NET**
+**Other containers: Castle Windsor, StructureMap, and Spring.NET, Pico and Avalon**
 
 ### [Caliburn-Micro/Caliburn.Micro](https://github.com/Caliburn-Micro/Caliburn.Micro)
 
