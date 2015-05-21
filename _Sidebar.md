@@ -38,6 +38,7 @@
     * [[Compress & Decompress study]]
     * [[Thread & Task study]]
     * [[Event & Signal study]]
+    * [[Web Service Study]]
     * [[Others]]
 * Design
   * Game design
