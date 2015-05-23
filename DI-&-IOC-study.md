@@ -86,6 +86,8 @@ Main features:
 - inject dependencies on existing objects
 - includes a sample projectto get you started
 
+[Minioc Wiki](https://bitbucket.org/Baalrukh/minioc/wiki/Home)
+
 ### [sebas77/Svelto](https://github.com/sebas77/Svelto)
 
 Svelto IoC Container is the evolution of my first IoC container that I created as Proof of concept. Svelto IoC is extensively used in the project I am working on Robocraft (http://www.robocraftgame.com)
