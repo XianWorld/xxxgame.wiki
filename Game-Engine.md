@@ -9,6 +9,10 @@
 
 * [Mono Compatibility](http://docs.unity3d.com/412/Documentation/ScriptReference/MonoCompatibility.html)
 
+* [【Unity3D基础教程】给初学者看的Unity教程（五）：详解Unity3D中的协程（Coroutine）](http://www.tuicool.com/articles/yyeUJz3)
+
+* [Unity3D中的Coroutine详解](http://blog.csdn.net/blues1021/article/details/40959915)
+
 ## Unreal
 
 ## Source Engine
