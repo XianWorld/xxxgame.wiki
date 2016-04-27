@@ -1,6 +1,7 @@
 ## C# & .Net
 
 * [线程处理对象和功能](https://msdn.microsoft.com/zh-cn/library/vstudio/9xyf641a(v=vs.80).aspx)
+* [Task-based Asynchronous Pattern (TAP)](https://msdn.microsoft.com/en-us/library/hh873175.aspx)
 
 ### [Quartz Enterprise Scheduler .NET](http://www.quartz-scheduler.net/)
 
